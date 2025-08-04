@@ -44,11 +44,75 @@ Identifique e incluya una definición de los conceptos, términos o expresiones 
 
 # Sección 2: Determinación de Necesidades
 ## Requisitos Funcionales:
-Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales.
-Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
+
+#### **Técnicas de Elicitación de Requerimientos**
+
+Para la identificación de los requisitos funcionales del sistema, se aplicaron las siguientes técnicas:
+
+| Técnica                                            | Descripción                                                                                                              | Fecha      | Participantes                                      | Evidencia                                    |
+| -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------- | -------------------------------------------------- | -------------------------------------------- |
+| **Entrevistas estructuradas**                      | Se realizó una reunión con el cliente para asentar las bases del proyecto, entrevistas con líderes de equipo y personal administrativo para entender el proceso actual de evaluación. | 04/08/2025 | Luis Cano, 4 líderes de equipo.      | Foto de la reunion y notas adjuntas. |
+| **Cuestionario**                           | Se estructuró bien el problema a solucionar y los objetivos para identificar puntos críticos en el sistema actual.                  | 05/08/2025 | Product Owner y Scrum Master                       | Resultados en presentación estructurada.  |
+| **Workshops colaborativos (sesiones de ideación)** | Sesión de trabajo conjunto entre el equipo técnico y líderes para definir necesidades y prioridades.                     | 05/08/2025 | Jose Jimenez, Daniel Arcila, Lucas Higuita, Andres Garnica | Mural colaborativo y acta de reunión.        |
+
+---
+
+### **Requisitos Funcionales Identificados**
+
+| ID   | Requisito                               | Descripción                                                                               |
+| ---- | --------------------------------------- | ----------------------------------------------------------------------------------------- |
+| RF01 | Autenticación OAuth2                    | Acceso seguro mediante autenticación federada.                                            |
+| RF02 | Dashboard por tipo de usuario           | Dashboards diferenciados para líderes y administrativos.                                  |
+| RF03 | Registro y trazabilidad de evaluaciones | Cada evaluación debe almacenarse con historial y versiones.                               |
+| RF04 | Integración con Databricks              | Obtener datos en tiempo real para análisis objetivos.                                     |
+| RF05 | Evaluaciones automáticas con IA         | Generar retroalimentaciones, compromisos o felicitaciones usando inteligencia artificial. |
+| RF06 | Visualización de indicadores            | Ver promedios, KPIs individuales y grupales.                                              |
+| RF07 | Acceso a histórico por negociador       | Consultar todas las evaluaciones anteriores de cada negociador.                           |
+| RF08 | Gestión de pendientes                   | Mostrar alertas o notificaciones para evaluaciones no realizadas.                         |
+| RF09 | Exportación de resultados               | Permitir descarga de informes individuales o grupales en PDF/Excel.                       |
+| RF10 | Notificaciones automáticas              | Enviar alertas a líderes cuando haya nuevas evaluaciones que diligenciar.                 |
+
+
+
 ## Antecedentes:
-Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto.
-Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.
+
+---
+
+#### **1. Lattice**
+
+* **URL:** [https://lattice.com/](https://lattice.com/)
+* **Captura de Pantalla:**
+  ![Lattice Dashboard](https://lattice.com/assets/product/performance/hero.png)
+* **Descripción:**
+  Lattice es una plataforma avanzada de gestión de desempeño que permite realizar evaluaciones 360, establecer objetivos (OKRs) y generar retroalimentación continua.
+* **Diferenciador:**
+  Lattice está más orientada a grandes corporativos con estructuras de OKRs. A diferencia del proyecto propuesto, no está especializada en empresas de cobranza ni tiene integración con Databricks ni personalización para líderes operativos de campo.
+
+---
+
+#### **2. CultureAmp**
+
+* **URL:** [https://www.cultureamp.com/](https://www.cultureamp.com/)
+* **Captura de Pantalla:**
+  ![CultureAmp Interface](https://images.ctfassets.net/71iqk6p55zsu/4CtBtfZLF3p8IbIRSn7O09/0e44de96a086b805ebca5e3d1fda2c6f/Culture_Amp_Templates.png)
+* **Descripción:**
+  CultureAmp permite medir desempeño, cultura organizacional y compromiso. Tiene encuestas de 360 grados con dashboards avanzados.
+* **Diferenciador:**
+  Muy centrado en temas de clima organizacional y cultura empresarial. La solución para Visión Gerencial es más operativa, centrada en KPIs de recuperación de cartera y control individual por líder.
+
+---
+
+#### **3. 15Five**
+
+* **URL:** [https://www.15five.com/](https://www.15five.com/)
+* **Captura de Pantalla:**
+  ![15Five Screenshot](https://images.ctfassets.net/fzn2n1nzq965/2LTTcnq3DdL48qjLOrRZLs/9c0b0b3f84b4b8d65b14cb9e6c7d3e82/hero-homepage.png)
+* **Descripción:**
+  Plataforma para retroalimentación continua, seguimiento de desempeño y desarrollo del talento. Enfatiza las "conversaciones de mejora continua".
+* **Diferenciador:**
+  Centrada en desarrollo humano. La herramienta propuesta para Visión Gerencial tiene un enfoque más cuantitativo y automatizado basado en integración con KPIs financieros.
+
+
 
 # Sección 3: User Story Mapping y Backlog del Producto
 ## Story Mapping:
