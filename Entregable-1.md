@@ -2,11 +2,11 @@
 ## Descripción del Problema:
 Visión Gerencial, empresa especializada en recuperación de cartera, enfrenta dificultades en la evaluación del desempeño de sus negociadores. Actualmente, este proceso se realiza a través de formularios manuales y subjetivos en Microsoft Forms, lo que genera varios problemas:
 
-No hay trazabilidad de las evaluaciones anteriores.
+* No hay trazabilidad de las evaluaciones anteriores.
 
-Los resultados son subjetivos y no integran indicadores reales del negocio.
+* Los resultados son subjetivos y no integran indicadores reales del negocio.
 
-No se generan retroalimentaciones automáticas ni documentos de compromiso o reconocimiento.
+* No se generan retroalimentaciones automáticas ni documentos de compromiso o reconocimiento.
 
 Esto limita la capacidad de los líderes para tomar decisiones basadas en datos, dificulta el seguimiento del desempeño de los negociadores y afecta el control de la operación por parte de la parte administrativa.
 ## Solución Planteada:
