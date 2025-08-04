@@ -28,7 +28,7 @@ Esta aplicación contará con:
 ## Personas y Roles del Proyecto:
 | Nombre Completo         | Correo Institucional         | Rol                                      |
 |-------------------------|------------------------------|------------------------------------------|
-| Luis Cano               |        | Product Owner                            |
+| Luis Cano               | luiscano@grupovg.com.co      | Product Owner                            |
 | Daniel Arcila           | darcilas1@eafit.edu.co       | Scrum Master / Arquitecto y Desarrolador |
 | Lucas Higuita           | lhiguitab@eafit.edu.co       | Arquitecto y Desarrolador                |
 | Andrés Gárnica          | afgarnicar@eafit.edu.co      | Arquitecto y Desarrolador                |
