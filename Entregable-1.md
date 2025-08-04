@@ -128,7 +128,68 @@ Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe 
 
 # Sección 4: Diseño de la Arquitectura
 ## Alcance:
-Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.
+
+El MVP (Producto Mínimo Viable) representa la versión más básica y funcional del sistema de evaluación 360, que permita a **los líderes de Visión Gerencial** realizar evaluaciones de desempeño con base en datos objetivos, almacenarlas con trazabilidad y consultar indicadores clave de sus negociadores.
+
+El objetivo del MVP es poner en marcha la solución de forma funcional, aunque limitada, enfocándose en cubrir los procesos más críticos para los usuarios principales (líderes de equipo), dejando funcionalidades complementarias o avanzadas para versiones posteriores.
+
+---
+
+### **Funcionalidades incluidas en el MVP**
+
+| ID   | Requisito                               | Incluido en el MVP  | Justificación                                                                                                                  |
+| ---- | --------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| RF01 | Autenticación OAuth2                    | Sí                  | Es esencial para garantizar la seguridad mínima y segmentar el acceso por tipo de usuario.                                     |
+| RF02 | Dashboard por tipo de usuario           | Sí                  | Se requiere una visualización simple diferenciada para líderes y área administrativa desde el inicio.                          |
+| RF03 | Registro y trazabilidad de evaluaciones | Sí                  | Es la funcionalidad central del sistema: permite registrar evaluaciones y hacer seguimiento histórico.                         |
+| RF04 | Integración con Databricks              | Sí (versión básica) | Necesaria para alimentar indicadores reales. La integración se hará de forma inicial y simple, sin automatizaciones complejas. |
+| RF05 | Evaluaciones automáticas con IA         | No                  | Aunque es un valor agregado importante, no es indispensable en la primera versión funcional. Puede desarrollarse después.      |
+| RF06 | Visualización de indicadores            | Sí                  | Permite a los líderes tomar decisiones informadas. Se incluirán solo los indicadores clave definidos con el negocio.           |
+| RF07 | Acceso a histórico por negociador       | Sí                  | Es necesario que los líderes puedan consultar evaluaciones pasadas de cada negociador para seguimiento y retroalimentación.    |
+| RF08 | Gestión de pendientes                   | No                  | No es imprescindible para que el proceso de evaluación funcione. Se puede gestionar manualmente en esta etapa.                 |
+| RF09 | Exportación de resultados               | No                  | En la versión inicial no se requiere exportar los datos. Esta funcionalidad puede añadirse más adelante.                       |
+| RF10 | Notificaciones automáticas              | No                  | El envío de alertas automáticas no es vital para la operación básica y se dejará para una futura versión.                      |
+
+---
+
+### **Requisitos No Funcionales considerados en el MVP**
+
+| ID    | Requisito                          | Incluido en el MVP  | Justificación                                                                                                                           |
+| ----- | ---------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
+| RNF01 | Rendimiento del sistema            | Sí                  | Se buscará que el sistema responda en tiempos aceptables para el usuario final.                                                         |
+| RNF02 | Seguridad y protección de datos    | Sí (nivel básico)   | Se implementará autenticación y cifrado en tránsito para proteger la información crítica.                                               |
+| RNF03 | Usabilidad                         | Sí (nivel básico)   | La interfaz será funcional y clara, aunque sin personalización avanzada. Lo importante es que sea utilizable desde el inicio.           |
+| RNF04 | Accesibilidad                      | No                  | No se abordarán requerimientos formales de accesibilidad en esta etapa inicial.                                                         |
+| RNF05 | Disponibilidad                     | Sí                  | El sistema deberá estar disponible de forma estable para los usuarios durante las jornadas laborales.                                   |
+| RNF06 | Escalabilidad                      | No                  | No se contempla un entorno escalable en esta fase; el foco está en validar la funcionalidad básica.                                     |
+| RNF07 | Mantenibilidad                     | Sí (nivel básico)   | El código se organizará para permitir mejoras y crecimiento futuro, aunque no se aplicarán herramientas complejas de monitoreo o CI/CD. |
+| RNF08 | Integración robusta con Databricks | Sí (versión básica) | Se establecerá una conexión funcional con Databricks para traer datos, sin buscar aún un sistema de sincronización avanzada.            |
+| RNF09 | Exportación y backup               | No                  | Las copias de seguridad y exportaciones de datos no se contemplan para la primera versión.                                              |
+| RNF10 | Soporte de carga y concurrencia    | Sí (limitado)       | Se garantizará el funcionamiento estable con una carga controlada, suficiente para pilotos o pruebas con líderes reales.                |
+
+---
+
+### **Resumen del Alcance del MVP**
+
+El MVP **permitirá a los líderes**:
+
+* Ingresar de forma segura al sistema.
+* Visualizar un dashboard simple con indicadores de sus negociadores.
+* Registrar evaluaciones con criterios objetivos y subjetivos.
+* Consultar el histórico de evaluaciones previas.
+* Acceder a indicadores clave extraídos desde Databricks.
+
+**No se incluirán aún** funcionalidades avanzadas como:
+
+* Notificaciones automáticas.
+* Generación de retroalimentaciones con IA.
+* Exportaciones en PDF o Excel.
+* Accesibilidad certificada.
+* Escalado automatizado ni alta disponibilidad.
+
+El MVP será suficiente para **validar el proceso de evaluación digital**, recolectar retroalimentación de los usuarios clave y establecer la base para iteraciones futuras del producto.
+
+
 ## Requisitos No Funcionales:
 
 | ID    | Requisito                          | Descripción                                                                                                                                   |
@@ -144,7 +205,6 @@ Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la soluci�
 | RNF09 | Exportación y backup               | Soporte para exportar datos e informes. Backups automáticos diarios de evaluaciones, logs y configuraciones clave.                            |
 | RNF10 | Soporte de carga y concurrencia    | El sistema debe soportar al menos 50 usuarios concurrentes y hasta 15 peticiones por segundo en horas pico sin fallos ni degradaciones.       |
 
----
 
 ## Diagrama de Clases:
 Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.
