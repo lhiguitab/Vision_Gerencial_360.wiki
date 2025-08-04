@@ -1,2 +1,3 @@
 Durante la primera semana tras la definición de la empresa y problemática, como grupo no avanzamos mucho pues la idea que teníamos anteriormente a algunos del grupo no convencía en su totalidad. Por lo que optamos un cambio de idea de mano de la empresa Visión Gerencial en donde de la mano del señor Wilson Arcila y Luis Cano nos acogieron y asignaron un reto interesante para trabajar. 
+
 A partir de definir este reto nos pusimos a analizar bien el problema para poder comenzar a estructurar la solución al reto propuesto.
