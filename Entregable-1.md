@@ -82,7 +82,7 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://lattice.com/](https://lattice.com/)
 * **Captura de Pantalla:**
-  ![Lattice Dashboard](https://lattice.com/assets/product/performance/hero.png)
+  ![](https://storage.mlcdn.com/account_image/106188/jwnKjbH44lWr28KK46aijX0yFvT0TqQHLTpZrYqJ.png)
 * **Descripción:**
   Lattice es una plataforma avanzada de gestión de desempeño que permite realizar evaluaciones 360, establecer objetivos (OKRs) y generar retroalimentación continua.
 * **Diferenciador:**
@@ -94,7 +94,7 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://www.cultureamp.com/](https://www.cultureamp.com/)
 * **Captura de Pantalla:**
-  ![CultureAmp Interface](https://images.ctfassets.net/71iqk6p55zsu/4CtBtfZLF3p8IbIRSn7O09/0e44de96a086b805ebca5e3d1fda2c6f/Culture_Amp_Templates.png)
+  ![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/2e0f7b38-0ebb-4147-9126-b4eff86c21be.png?auto=format&q=50)
 * **Descripción:**
   CultureAmp permite medir desempeño, cultura organizacional y compromiso. Tiene encuestas de 360 grados con dashboards avanzados.
 * **Diferenciador:**
@@ -106,8 +106,7 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://www.15five.com/](https://www.15five.com/)
 * **Captura de Pantalla:**
-  ![15Five Screenshot](https://images.ctfassets.net/fzn2n1nzq965/2LTTcnq3DdL48qjLOrRZLs/9c0b0b3f84b4b8d65b14cb9e6c7d3e82/hero-homepage.png)
-* **Descripción:**
+  ![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/60fd5107-1bd5-4ad0-bfa3-5989b186c799.png?w=600&h=450&fit=fill&fill=blur&auto=format&q=50)* **Descripción:**
   Plataforma para retroalimentación continua, seguimiento de desempeño y desarrollo del talento. Enfatiza las "conversaciones de mejora continua".
 * **Diferenciador:**
   Centrada en desarrollo humano. La herramienta propuesta para Visión Gerencial tiene un enfoque más cuantitativo y automatizado basado en integración con KPIs financieros.
