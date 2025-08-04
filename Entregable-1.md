@@ -32,7 +32,7 @@ Esta aplicación contará con:
 | Daniel Arcila           | darcilas1@eafit.edu.co       | Scrum Master / Arquitecto y Desarrolador |
 | Lucas Higuita           | lhiguitab@eafit.edu.co       | Arquitecto y Desarrolador                |
 | Andrés Gárnica          | afgarnicar@eafit.edu.co      | Arquitecto y Desarrolador                |
-| Jose Alejandro Jimenéz  | @eafit.edu.co        | Arquitecto y Desarrolador                |
+| Jose Alejandro Jimenéz  | jajimenez4@eafit.edu.co        | Arquitecto y Desarrolador                |
 
 ## Público Objetivo y Contexto:
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.
