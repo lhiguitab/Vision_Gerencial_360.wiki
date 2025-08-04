@@ -1,3 +1,3 @@
 # Welcome to the Vision_Project wiki!
 
-* [Deriverable 1](Deriverable-1)
+* [Entregable 1](Entregable-1)
