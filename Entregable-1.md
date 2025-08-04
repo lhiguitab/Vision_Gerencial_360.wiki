@@ -9,6 +9,7 @@ Visión Gerencial, empresa especializada en recuperación de cartera, enfrenta d
 * No se generan retroalimentaciones automáticas ni documentos de compromiso o reconocimiento.
 
 Esto limita la capacidad de los líderes para tomar decisiones basadas en datos, dificulta el seguimiento del desempeño de los negociadores y afecta el control de la operación por parte de la parte administrativa.
+
 ## Solución Planteada:
 Se propone desarrollar una aplicación web 360 de evaluación de desempeño, que automatice el proceso, integre datos operacionales reales desde Databricks, permita evaluar indicadores objetivos y subjetivos, y genere retroalimentación automática basada en IA.
 
@@ -23,8 +24,16 @@ Esta aplicación contará con:
 * Integración de datos en tiempo real desde Databricks.
 
 * Generación automática de recomendaciones mediante OpenAI.
+
 ## Personas y Roles del Proyecto:
-Una tabla que lista los integrantes del equipo, su correo institucional, y el rol que desempeña.
+| Nombre Completo         | Correo Institucional         | Rol                                      |
+|-------------------------|------------------------------|------------------------------------------|
+| Luis Cano               |        | Product Owner                            |
+| Daniel Arcila           | darcilas1@eafit.edu.co       | Scrum Master / Arquitecto y Desarrolador |
+| Lucas Higuita           | lhiguitab@eafit.edu.co       | Arquitecto y Desarrolador                |
+| Andrés Gárnica          | afgarnicar@eafit.edu.co      | Arquitecto y Desarrolador                |
+| Jose Alejandro Jimenéz  | @eafit.edu.co        | Arquitecto y Desarrolador                |
+
 ## Público Objetivo y Contexto:
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.
 RECOMENDACIÓN: Elaborar un diagrama de contexto.
