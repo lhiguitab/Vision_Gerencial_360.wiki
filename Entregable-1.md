@@ -130,8 +130,22 @@ Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe 
 ## Alcance:
 Se refiere al alcance que tendrá el MVP a desarrollar con respecto a la solución completa planteada.
 ## Requisitos No Funcionales:
-Descripción de tiempos esperados en el sistema, cantidad de usuarios que lo usaran, peticiones a recibir por segundo, y otras dimensiones y medidas que den claridad sobre el tamaño de los escenarios donde será usado el sistema.
-Adicionar cualesquiera otros requisitos no funcionales a tener en cuenta, como seguridad, accesibilidad, usabilidad, etc.
+
+| ID    | Requisito                          | Descripción                                                                                                                                   |
+| ----- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| RNF01 | Rendimiento del sistema            | El sistema debe responder en menos de 2 segundos en operaciones estándar y menos de 5 segundos en procesos de IA como generación de feedback. |
+| RNF02 | Seguridad y protección de datos    | Autenticación mediante OAuth2, cifrado de datos en tránsito y en reposo, roles definidos, y registro de actividad (logs de auditoría).        |
+| RNF03 | Usabilidad                         | Interfaz intuitiva, con validaciones en tiempo real, navegación clara y diseño responsivo compatible con tabletas y computadores.             |
+| RNF04 | Accesibilidad                      | Cumplimiento con los estándares WCAG 2.1 AA: navegación por teclado, contraste adecuado y soporte básico para lectores de pantalla.           |
+| RNF05 | Disponibilidad                     | El sistema debe garantizar una disponibilidad mínima del 99.5% mensual, especialmente durante los períodos de evaluación.                     |
+| RNF06 | Escalabilidad                      | Arquitectura capaz de escalar horizontalmente para soportar un crecimiento de usuarios y evaluaciones sin degradación del rendimiento.        |
+| RNF07 | Mantenibilidad                     | Código modular y documentado. API REST documentada con Swagger. Cobertura de pruebas superior al 80%.                                         |
+| RNF08 | Integración robusta con Databricks | Debe garantizar consistencia de datos incluso si hay latencia o intermitencia temporal entre fuentes de datos.                                |
+| RNF09 | Exportación y backup               | Soporte para exportar datos e informes. Backups automáticos diarios de evaluaciones, logs y configuraciones clave.                            |
+| RNF10 | Soporte de carga y concurrencia    | El sistema debe soportar al menos 50 usuarios concurrentes y hasta 15 peticiones por segundo en horas pico sin fallos ni degradaciones.       |
+
+---
+
 ## Diagrama de Clases:
 Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.
 Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.
