@@ -209,14 +209,33 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 ## Diagrama de Clases:
 Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.
 Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.
+
+
 ## Descripción de los Componentes:
 Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.
 Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.
+
+
 ## Diagrama de Componentes:
 Diagrama que muestre la solución arquitectónica del sistema.
 Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios.
+
+
 ## Tecnologías a Emplear:
-Nombre y descripción de las herramientas y plataformas tecnológicas requeridas para el desarrollo.
+| Herramienta / Plataforma                       | Nombre                                      | Descripción y Justificación                                                                                                                                                                                                         |
+| ---------------------------------------------- | ------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Framework web**                              | Django                                      | Framework web en Python que permite un desarrollo rápido y estructurado. Incluye ORM, panel administrativo, sistema de autenticación y plantillas HTML. Ideal para construir el MVP sin necesidad de frameworks frontend complejos. |
+| **Lenguaje de programación**                   | Python 3.x                                  | Lenguaje principal del desarrollo. Utilizado tanto para la lógica del backend como para el manejo de integraciones y posibles procesos con IA en el futuro.                                                                         |
+| **Base de datos**                              | PostgreSQL                                  | Sistema de base de datos relacional robusto, escalable y con soporte completo en Django. Ideal para manejar relaciones complejas como usuarios, evaluaciones, roles, etc.                                                           |
+| **ORM**                                        | Django ORM                                  | Sistema de mapeo objeto-relacional incorporado en Django, que permite trabajar con la base de datos sin escribir SQL directamente. Facilita la mantenibilidad.                                                                      |
+| **Sistema de autenticación**                   | Django Allauth (con OAuth2)                 | Biblioteca de Django para autenticación que soporta OAuth2. Permite implementar el login seguro requerido con roles diferenciados para líderes y administrativos.                                                                   |
+| **Frontend**                                   | Django Templates (HTML + Bootstrap básico)  | El frontend se desarrollará utilizando el motor de plantillas de Django junto con HTML, CSS y Bootstrap básico. Esto permite mantener la interfaz funcional y responsiva sin necesidad de JavaScript avanzado.                      |
+| **Plataforma de integración de datos**         | Databricks (conexión vía PyODBC o API REST) | Utilizada para consultar en tiempo real los indicadores operativos necesarios para alimentar las evaluaciones. Se establecerá una conexión directa desde Python utilizando PyODBC, pandas o peticiones HTTP según disponibilidad.   |
+| **Entorno de desarrollo**                      | Visual Studio Code / PyCharm                | Editores recomendados para el desarrollo en Python. Ofrecen herramientas de depuración, gestión de entornos virtuales y control de versiones.                                                                                       |
+| **Control de versiones**                       | Git + GitHub / GitLab                       | Herramientas para gestionar el código fuente, trabajar en equipo y mantener trazabilidad de los cambios. GitHub es ideal para colaboración y seguimiento.                                                                           |
+| **Entorno de ejecución local**                 | Docker (opcional)                           | Aunque no es obligatorio, se puede usar Docker para garantizar entornos reproducibles y facilitar despliegue en pruebas. Si no se usa, se trabajará con entornos virtuales (`venv`).                                                |
+| **IA para retroalimentación (no en MVP)** | OpenAI API                                  | Se prevé usar la API de OpenAI (por ejemplo, GPT) para generar sugerencias automáticas de retroalimentación en versiones posteriores.                                                            |
+
 
 # Sección 5: Diseño de Interfaces
 ## Prototipo:
