@@ -14,15 +14,15 @@ Se propone desarrollar una aplicación web 360 de evaluación de desempeño, que
 
 Esta aplicación contará con:
 
-Autenticación con OAuth2.
+* Autenticación con OAuth2.
 
-Dashboards de indicadores por tipo de usuario.
+* Dashboards de indicadores por tipo de usuario.
 
-Evaluaciones con trazabilidad histórica.
+* Evaluaciones con trazabilidad histórica.
 
-Integración de datos en tiempo real desde Databricks.
+* Integración de datos en tiempo real desde Databricks.
 
-Generación automática de recomendaciones mediante OpenAI.
+* Generación automática de recomendaciones mediante OpenAI.
 ## Personas y Roles del Proyecto:
 Una tabla que lista los integrantes del equipo, su correo institucional, y el rol que desempeña.
 ## Público Objetivo y Contexto:
