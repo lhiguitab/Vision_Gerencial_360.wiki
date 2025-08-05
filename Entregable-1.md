@@ -35,8 +35,22 @@ Esta aplicación contará con:
 | Jose Alejandro Jimenéz  | jajimenez4@eafit.edu.co        | Arquitecto y Desarrolador                |
 
 ## Público Objetivo y Contexto:
-Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.
-RECOMENDACIÓN: Elaborar un diagrama de contexto.
+
+### Tipos de usuarios:
+
+#### **Líderes de negociadores**
+Encargados de supervisar entre 15 y 30 negociadores. Deben acceder al sistema para consultar indicadores individuales, realizar evaluaciones y generar retroalimentaciones automáticas a los miembros de su equipo.
+
+#### **Área administrativa**
+Accede a dashboards globales que muestran indicadores agregados de desempeño por líder, negociador, y por semestre. Usan esta información para tomar decisiones estratégicas y de mejora continua.
+
+### Tecnología requerida:
+
+- Navegador web moderno (Chrome, Edge, Firefox).
+- Acceso a Internet.
+- Dispositivo con pantalla suficiente para visualizar dashboards (PC o portátil).
+
+
 ## Diagrama de Flujo:
 ![WhatsApp Image 2025-08-04 at 8 41 06 PM](https://github.com/user-attachments/assets/a88ba145-24ec-4b43-9ea9-e8da2613f0d1)
 
