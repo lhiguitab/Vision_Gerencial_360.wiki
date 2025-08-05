@@ -40,6 +40,17 @@ RECOMENDACIÓN: Elaborar un diagrama de contexto.
 ## Diagrama de Flujo:
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
 ## Glosario de Términos:
+| Término         | Definición         |
+|-------------------------|------------------------------|
+| Evaluación del ser               | Evaluación subjetiva basada en preguntas de percepción del desempeño humano.      |
+| Evaluación 360               | Evaluación integral que combina indicadores cuantitativos y cualitativos.      |
+| KPI               | Key Performance Indicator. Indicador clave de rendimiento.      |
+| Recaudo               | Monto total recuperado por un negociador en un periodo.      |
+| Conversión               | Porcentaje de gestiones exitosas frente al total de contactos.      |
+| Databricks               | Plataforma de análisis de datos utilizada para orquestar los KPIs.      |
+| OpenAI               | Herramienta de inteligencia artificial utilizada para generar sugerencias.      |
+| OAuth2               | Protocolo de autenticación segura para gestionar el acceso a la aplicación.      |
+
 Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
 
 # Sección 2: Determinación de Necesidades
