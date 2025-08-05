@@ -101,7 +101,7 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 | RF13 | Sugerencias automáticas IA              | IA genera documento con compromisos o felicitaciones según resultados.                    |
 | RF14 | Acceso limitado por rol                 | Los líderes solo pueden ver datos de sus negociadores asignados.                          |
 
-### **Requisitos No Funcionales **
+### Requisitos No Funcionales 
 | ID    | Requisito                               | Descripción                                                                               |
 | ----  | --------------------------------------- | ----------------------------------------------------------------------------------------- |
 | RNF01 | Tiempo de respuesta                     | Las vistas deben cargar en menos de 3 segundos.                                           |
