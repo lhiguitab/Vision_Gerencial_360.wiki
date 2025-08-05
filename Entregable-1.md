@@ -107,7 +107,8 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://lattice.com/](https://lattice.com/)
 * **Captura de Pantalla:**
-  ![](https://storage.mlcdn.com/account_image/106188/jwnKjbH44lWr28KK46aijX0yFvT0TqQHLTpZrYqJ.png)
+  
+![](https://storage.mlcdn.com/account_image/106188/jwnKjbH44lWr28KK46aijX0yFvT0TqQHLTpZrYqJ.png)
 * **Descripción:**
   Lattice es una plataforma avanzada de gestión de desempeño que permite realizar evaluaciones 360, establecer objetivos (OKRs) y generar retroalimentación continua.
 * **Diferenciador:**
@@ -119,7 +120,8 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://www.cultureamp.com/](https://www.cultureamp.com/)
 * **Captura de Pantalla:**
-  ![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/2e0f7b38-0ebb-4147-9126-b4eff86c21be.png?auto=format&q=50)
+  
+![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/2e0f7b38-0ebb-4147-9126-b4eff86c21be.png?auto=format&q=50)
 * **Descripción:**
   CultureAmp permite medir desempeño, cultura organizacional y compromiso. Tiene encuestas de 360 grados con dashboards avanzados.
 * **Diferenciador:**
@@ -131,7 +133,9 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 * **URL:** [https://www.15five.com/](https://www.15five.com/)
 * **Captura de Pantalla:**
-  ![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/60fd5107-1bd5-4ad0-bfa3-5989b186c799.png?w=600&h=450&fit=fill&fill=blur&auto=format&q=50)* **Descripción:**
+
+![](https://gdm-catalog-fmapi-prod.imgix.net/ProductScreenshot/60fd5107-1bd5-4ad0-bfa3-5989b186c799.png?w=600&h=450&fit=fill&fill=blur&auto=format&q=50)
+* **Descripción:**
   Plataforma para retroalimentación continua, seguimiento de desempeño y desarrollo del talento. Enfatiza las "conversaciones de mejora continua".
 * **Diferenciador:**
   Centrada en desarrollo humano. La herramienta propuesta para Visión Gerencial tiene un enfoque más cuantitativo y automatizado basado en integración con KPIs financieros.
