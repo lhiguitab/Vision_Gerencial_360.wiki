@@ -52,7 +52,7 @@ Accede a dashboards globales que muestran indicadores agregados de desempeño po
 
 
 ## Diagrama de Flujo:
-![WhatsApp Image 2025-08-04 at 8 41 06 PM](https://github.com/user-attachments/assets/a88ba145-24ec-4b43-9ea9-e8da2613f0d1)
+![WhatsApp Image 2025-08-05 at 9 21 41 AM](https://github.com/user-attachments/assets/bcfd4281-1298-4b4b-90b1-0cc80c291602)
 
 ## Glosario de Términos:
 | Término         | Definición         |
