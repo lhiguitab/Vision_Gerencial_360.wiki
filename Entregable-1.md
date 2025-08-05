@@ -96,6 +96,10 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 | RF08 | Gestión de pendientes                   | Mostrar alertas o notificaciones para evaluaciones no realizadas.                         |
 | RF09 | Exportación de resultados               | Permitir descarga de informes individuales o grupales en PDF/Excel.                       |
 | RF10 | Notificaciones automáticas              | Enviar alertas a líderes cuando haya nuevas evaluaciones que diligenciar.                 |
+| RF11 | Evaluación del ser                      | Formulario estructurado con preguntas de 1 a 5 con evaluación objetiva.                   |
+| RF12 | Promedio automático                     | Calcular automáticamente porcentaje final de desempeño.                                   |
+| RF13 | Sugerencias automáticas IA              | IA genera documento con compromisos o felicitaciones según resultados.                    |
+| RF14 | Acceso limitado por rol                 | Los líderes solo pueden ver datos de sus negociadores asignados.                          |
 
 
 
