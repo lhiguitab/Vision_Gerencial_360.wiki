@@ -51,7 +51,6 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 | OpenAI               | Herramienta de inteligencia artificial utilizada para generar sugerencias.      |
 | OAuth2               | Protocolo de autenticación segura para gestionar el acceso a la aplicación.      |
 
-Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
 
 # Sección 2: Determinación de Necesidades
 ## Requisitos Funcionales:
