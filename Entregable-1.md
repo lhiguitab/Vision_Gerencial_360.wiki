@@ -38,7 +38,8 @@ Esta aplicación contará con:
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema.
 RECOMENDACIÓN: Elaborar un diagrama de contexto.
 ## Diagrama de Flujo:
-Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
+![WhatsApp Image 2025-08-04 at 8 41 06 PM](https://github.com/user-attachments/assets/a88ba145-24ec-4b43-9ea9-e8da2613f0d1)
+
 ## Glosario de Términos:
 | Término         | Definición         |
 |-------------------------|------------------------------|
