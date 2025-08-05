@@ -101,8 +101,6 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 ## Antecedentes:
 
----
-
 #### **1. Lattice**
 
 * **URL:** [https://lattice.com/](https://lattice.com/)
