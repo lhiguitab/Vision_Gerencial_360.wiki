@@ -76,9 +76,9 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 | Técnica                                            | Descripción                                                                                                              | Fecha      | Participantes                                      | Evidencia                                    |
 | -------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------ | ---------- | -------------------------------------------------- | -------------------------------------------- |
-| **Entrevistas estructuradas**                      | Se realizó una reunión con el cliente para asentar las bases del proyecto, entrevistas con líderes de equipo y personal administrativo para entender el proceso actual de evaluación. | 04/08/2025 | Luis Cano, 4 líderes de equipo.      | Foto de la reunion y notas adjuntas. |
-| **Cuestionario**                           | Se estructuró bien el problema a solucionar y los objetivos para identificar puntos críticos en el sistema actual.                  | 05/08/2025 | Product Owner y Scrum Master                       | Resultados en presentación estructurada.  |
-| **Workshops colaborativos (sesiones de ideación)** | Sesión de trabajo conjunto entre el equipo técnico y líderes para definir necesidades y prioridades.                     | 05/08/2025 | Jose Jimenez, Daniel Arcila, Lucas Higuita, Andres Garnica | Mural colaborativo y acta de reunión.        |
+| **Reuniones Informativas**                      | Se realizó una reunión con el cliente para asentar las bases del proyecto, conversación y lluvia de ideas realizada en conjunto con Wilson y Luis para entender el proceso actual de evaluación. | 04/08/2025 | Luis Cano y Wilson Arcila.      | Foto de la reunión y notas adjuntas. |
+| **Estudio de Cuestionario**                           | Se estructuró bien el problema a solucionar y los objetivos para identificar puntos críticos en el sistema actual.                  | 05/08/2025 | Luis Cano y Daniel Arcila.                       | Resultados en presentación estructurada.  |
+| **Retroalimentación de Propuesta** | Sesión de solución de dudas y finalizar el planteamiento de la solución entre el equipo técnico, Luis Cano y el acompañamiento de la empresa.                     | 05/08/2025 | Jose Jiménez, Daniel Arcila, Lucas Higuita, Andrés Garnica y Luis Cano. | Mural colaborativo y acta de reunión.        |
 
 ---
 
