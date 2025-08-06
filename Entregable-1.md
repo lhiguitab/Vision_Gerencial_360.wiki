@@ -171,61 +171,16 @@ Enlace del Backlog Estructurado: https://github.com/users/lhiguitab/projects/6
 Enlace del Backlog del Sprint 1: https://github.com/users/lhiguitab/projects/6/views/3?filterQuery=-status%3ATodo%2C"SPRINT+2"%2C"SPRINT+3"&groupedBy%5BcolumnId%5D=&visibleFields=%5B"Title"%2C"Assignees"%2C"Status"%2C"Labels"%5D
 
 ### Descripción de las Historias de Usuario:
-#### HU01: Inicio de sesión seguro para líderes.
-Como líder, quiero iniciar sesión de forma segura para acceder a la plataforma.
+| ID     | Historia de Usuario                                                                 | Criterios de Aceptación                                                                                                                                               |
+|--------|--------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| HU01   | **Inicio de sesión seguro para líderes**                                                                 | - El sistema debe validar usuario y contraseña contra la base de datos. <br> - Debe permitir iniciar sesión solo con credenciales correctas. <br> - Si las credenciales son inválidas, debe mostrar un mensaje de error claro. |
+| HU02   | **Visualización de negociadores asignados**                                         | - Al iniciar sesión, se listan únicamente los negociadores asignados al líder. <br> - La lista debe mostrar nombre, ID y estado de evaluaciones pendientes. <br> - Si no tiene negociadores asignados, debe mostrar un mensaje informativo. |
+| HU03   | **Listado de evaluaciones pendientes por negociador**                               | - Cada negociador debe mostrar el número de evaluaciones pendientes. <br> - La lista de pendientes debe actualizarse automáticamente si se completa una evaluación. <br> - Si no hay evaluaciones pendientes, debe indicarlo de manera visible. |
+| HU04   | **Inicio de evaluación de desempeño para negociador**                               | - Al hacer clic en un negociador, debe aparecer la opción "Iniciar evaluación". <br> - El formulario de evaluación debe cargarse correctamente con sus indicadores. <br> - No debe permitir iniciar la evaluación si ya existe una en progreso no completada. |
+| HU05   | **Visualización de indicadores históricos y actuales del negociador**               | - Se deben mostrar indicadores clave: conversión, recaudación, ausentismo, etc. <br> - Debe existir un gráfico de tendencias de desempeño histórico. <br> - La información debe provenir de Databricks en tiempo real. |
+| HU06   | **Consulta de última evaluación del negociador**                                    | - El sistema debe mostrar la última evaluación con fecha y puntaje. <br> - Debe permitir visualizar comentarios o retroalimentación previa. <br> - Si no hay evaluaciones previas, mostrar un mensaje indicando que será la primera. |
+| HU07   | **Diligenciamiento de evaluación del ser con escala 1-5**                           | - Cada pregunta debe permitir seleccionar un valor del 1 al 5. <br> - El sistema debe validar que todas las preguntas estén respondidas antes de enviar. <br> - Al guardar, debe confirmarse que la evaluación fue registrada correctamente. |
 
-**Criterios de aceptación:**
-* El sistema debe validar usuario y contraseña contra la base de datos.
-* Debe permitir iniciar sesión solo con credenciales correctas.
-* Si las credenciales son inválidas, debe mostrar un mensaje de error claro.
-
-#### HU02: Visualización de negociadores asignados
-Como líder, quiero ver todos mis negociadores asignados al iniciar sesión, para comenzar mis evaluaciones.
-
-**Criterios de aceptación:**
-* Al iniciar sesión, se listan únicamente los negociadores asignados al líder.
-* La lista debe mostrar nombre, ID y estado de evaluaciones pendientes.
-* Si no tiene negociadores asignados, debe mostrar un mensaje informativo.
-
-#### HU03: Listado de evaluaciones pendientes por negociador.
-Como líder, quiero visualizar las evaluaciones pendientes por cada negociador, para saber cuál debo diligenciar.
-
-**Criterios de aceptación:**
-* Cada negociador debe mostrar el número de evaluaciones pendientes.
-* La lista de pendientes debe actualizarse automáticamente si se completa una evaluación.
-* Si no hay evaluaciones pendientes, debe indicarlo de manera visible.
-
-#### HU04: Inicio de evaluación de desempeño para negociador.
-Como líder, quiero iniciar una nueva evaluación para un negociador seleccionado, para analizar su desempeño.
-
-**Criterios de aceptación:**
-* Al hacer clic en un negociador, debe aparecer la opción "Iniciar evaluación".
-* El formulario de evaluación debe cargarse correctamente con sus indicadores.
-* No debe permitir iniciar la evaluación si ya existe una en progreso no completada.
-
-#### HU05: Visualización de indicadores históricos y actuales del negociador.
-Como líder, quiero ver los indicadores históricos y actuales del negociador en gráficas, para evaluar su progreso.
-
-**Criterios de aceptación:**
-* Se deben mostrar indicadores clave: conversión, recaudación, ausentismo, etc.
-* Debe existir un gráfico de tendencias de desempeño histórico.
-* La información debe provenir de Databricks en tiempo real.
-
-#### HU06: Consulta de última evaluación del negociador.
-Como líder, quiero consultar la última evaluación de un negociador antes de diligenciar una nueva, para tener contexto.
-
-**Criterios de aceptación:**
-* El sistema debe mostrar la última evaluación con fecha y puntaje.
-* Debe permitir visualizar comentarios o retroalimentación previa.
-* Si no hay evaluaciones previas, mostrar un mensaje indicando que será la primera.
-
-#### HU07: Diligenciamiento de evaluación del ser con escala 1-5.
-Como líder, quiero calificar preguntas de 1 a 5 durante la evaluación del ser, para dar una valoración objetiva.
-
-**Criterios de aceptación:**
-* Cada pregunta debe permitir seleccionar un valor del 1 al 5.
-* El sistema debe validar que todas las preguntas estén respondidas antes de enviar.
-* Al guardar, debe confirmarse que la evaluación fue registrada correctamente.
 
 # Sección 4: Diseño de la Arquitectura
 ## Alcance:
