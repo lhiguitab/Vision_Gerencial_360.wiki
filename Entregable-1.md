@@ -180,40 +180,6 @@ El objetivo del MVP es poner en marcha la solución de forma funcional, aunque l
 
 ---
 
-### **Funcionalidades incluidas en el MVP**
-
-| ID   | Requisito                               | Incluido en el MVP  | Justificación                                                                                                                  |
-| ---- | --------------------------------------- | ------------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| RF01 | Autenticación OAuth2                    | Sí                  | Es esencial para garantizar la seguridad mínima y segmentar el acceso por tipo de usuario.                                     |
-| RF02 | Dashboard por tipo de usuario           | Sí                  | Se requiere una visualización simple diferenciada para líderes y área administrativa desde el inicio.                          |
-| RF03 | Registro y trazabilidad de evaluaciones | Sí                  | Es la funcionalidad central del sistema: permite registrar evaluaciones y hacer seguimiento histórico.                         |
-| RF04 | Integración con Databricks              | Sí (versión básica) | Necesaria para alimentar indicadores reales. La integración se hará de forma inicial y simple, sin automatizaciones complejas. |
-| RF05 | Evaluaciones automáticas con IA         | No                  | Aunque es un valor agregado importante, no es indispensable en la primera versión funcional. Puede desarrollarse después.      |
-| RF06 | Visualización de indicadores            | Sí                  | Permite a los líderes tomar decisiones informadas. Se incluirán solo los indicadores clave definidos con el negocio.           |
-| RF07 | Acceso a histórico por negociador       | Sí                  | Es necesario que los líderes puedan consultar evaluaciones pasadas de cada negociador para seguimiento y retroalimentación.    |
-| RF08 | Gestión de pendientes                   | No                  | No es imprescindible para que el proceso de evaluación funcione. Se puede gestionar manualmente en esta etapa.                 |
-| RF09 | Exportación de resultados               | No                  | En la versión inicial no se requiere exportar los datos. Esta funcionalidad puede añadirse más adelante.                       |
-| RF10 | Notificaciones automáticas              | No                  | El envío de alertas automáticas no es vital para la operación básica y se dejará para una futura versión.                      |
-
----
-
-### **Requisitos No Funcionales considerados en el MVP**
-
-| ID    | Requisito                          | Incluido en el MVP  | Justificación                                                                                                                           |
-| ----- | ---------------------------------- | ------------------- | --------------------------------------------------------------------------------------------------------------------------------------- |
-| RNF01 | Rendimiento del sistema            | Sí                  | Se buscará que el sistema responda en tiempos aceptables para el usuario final.                                                         |
-| RNF02 | Seguridad y protección de datos    | Sí (nivel básico)   | Se implementará autenticación y cifrado en tránsito para proteger la información crítica.                                               |
-| RNF03 | Usabilidad                         | Sí (nivel básico)   | La interfaz será funcional y clara, aunque sin personalización avanzada. Lo importante es que sea utilizable desde el inicio.           |
-| RNF04 | Accesibilidad                      | No                  | No se abordarán requerimientos formales de accesibilidad en esta etapa inicial.                                                         |
-| RNF05 | Disponibilidad                     | Sí                  | El sistema deberá estar disponible de forma estable para los usuarios durante las jornadas laborales.                                   |
-| RNF06 | Escalabilidad                      | No                  | No se contempla un entorno escalable en esta fase; el foco está en validar la funcionalidad básica.                                     |
-| RNF07 | Mantenibilidad                     | Sí (nivel básico)   | El código se organizará para permitir mejoras y crecimiento futuro, aunque no se aplicarán herramientas complejas de monitoreo o CI/CD. |
-| RNF08 | Integración robusta con Databricks | Sí (versión básica) | Se establecerá una conexión funcional con Databricks para traer datos, sin buscar aún un sistema de sincronización avanzada.            |
-| RNF09 | Exportación y backup               | No                  | Las copias de seguridad y exportaciones de datos no se contemplan para la primera versión.                                              |
-| RNF10 | Soporte de carga y concurrencia    | Sí (limitado)       | Se garantizará el funcionamiento estable con una carga controlada, suficiente para pilotos o pruebas con líderes reales.                |
-
----
-
 ### **Resumen del Alcance del MVP**
 
 El MVP **permitirá a los líderes**:
@@ -239,7 +205,7 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 
 | ID    | Requisito                          | Descripción                                                                                                                                   |
 | ----- | ---------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
-| RNF01 | Rendimiento del sistema            | El sistema debe responder en menos de 2 segundos en operaciones estándar y menos de 5 segundos en procesos de IA como generación de feedback. |
+| RNF01 | Rendimiento del sistema            | El sistema debe responder en menos de 3 segundos en operaciones estándar y menos de 5 segundos en procesos de IA como generación de feedback. |
 | RNF02 | Seguridad y protección de datos    | Autenticación mediante OAuth2, cifrado de datos en tránsito y en reposo, roles definidos, y registro de actividad (logs de auditoría).        |
 | RNF03 | Usabilidad                         | Interfaz intuitiva, con validaciones en tiempo real, navegación clara y diseño responsivo compatible con tabletas y computadores.             |
 | RNF04 | Accesibilidad                      | Cumplimiento con los estándares WCAG 2.1 AA: navegación por teclado, contraste adecuado y soporte básico para lectores de pantalla.           |
