@@ -29,10 +29,10 @@ Esta aplicación contará con:
 | Nombre Completo         | Correo Institucional         | Rol                                      |
 |-------------------------|------------------------------|------------------------------------------|
 | Luis Cano               | luiscano@grupovg.com.co      | Product Owner                            |
-| Daniel Arcila           | darcilas1@eafit.edu.co       | Scrum Master / Arquitecto y Desarrolador |
-| Lucas Higuita           | lhiguitab@eafit.edu.co       | Arquitecto y Desarrolador                |
-| Andrés Gárnica          | afgarnicar@eafit.edu.co      | Arquitecto y Desarrolador                |
-| Jose Alejandro Jimenéz  | jajimenez4@eafit.edu.co        | Arquitecto y Desarrolador                |
+| Daniel Arcila           | darcilas1@eafit.edu.co       | Scrum Master                             |
+| Lucas Higuita           | lhiguitab@eafit.edu.co       | Dev Team                                 |
+| Andrés Gárnica          | afgarnicar@eafit.edu.co      | Dev Team                                 |
+| Jose Alejandro Jimenéz  | jajimenez4@eafit.edu.co      | Dev Team                                 |
 
 ## Público Objetivo y Contexto:
 
