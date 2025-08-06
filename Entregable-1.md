@@ -101,17 +101,6 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 | RF13 | Sugerencias automáticas IA              | IA genera documento con compromisos o felicitaciones según resultados.                    |
 | RF14 | Acceso limitado por rol                 | Los líderes solo pueden ver datos de sus negociadores asignados.                          |
 
-### Requisitos No Funcionales 
-| ID    | Requisito                               | Descripción                                                                               |
-| ----  | --------------------------------------- | ----------------------------------------------------------------------------------------- |
-| RNF01 | Tiempo de respuesta                     | Las vistas deben cargar en menos de 3 segundos.                                           |
-| RND02 | Seguridad de datos                      | Toda la información sensible debe estar encriptada.                                       |
-| RNF03 | Accesibilidad                           | Debe ser usable desde navegadores y dispositivos móviles.                                 |
-| RNF04 | Escalabilidad                           | El sistema debe soportar al menos 20 usuarios concurrentes sin fallos.                    |
-| RNF05 | Usabilidad                              | La interfaz debe ser intuitiva y fácil de navegar para usuarios no técnicos.              |
-| RNF06 | Disponibilidad                          | El sistema debe estar disponible 99% del tiempo.                                          |
-
-
 
 ## Antecedentes:
 
@@ -259,7 +248,7 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 | RNF07 | Mantenibilidad                     | Código modular y documentado. API REST documentada con Swagger. Cobertura de pruebas superior al 80%.                                         |
 | RNF08 | Integración robusta con Databricks | Debe garantizar consistencia de datos incluso si hay latencia o intermitencia temporal entre fuentes de datos.                                |
 | RNF09 | Exportación y backup               | Soporte para exportar datos e informes. Backups automáticos diarios de evaluaciones, logs y configuraciones clave.                            |
-| RNF10 | Soporte de carga y concurrencia    | El sistema debe soportar al menos 50 usuarios concurrentes y hasta 15 peticiones por segundo en horas pico sin fallos ni degradaciones.       |
+| RNF10 | Soporte de carga y concurrencia    | El sistema debe soportar al menos 20 usuarios concurrentes y hasta 15 peticiones por segundo en horas pico sin fallos ni degradaciones.       |
 
 
 ## Diagrama de Clases:
