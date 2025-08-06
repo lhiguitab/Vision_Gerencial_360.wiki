@@ -156,16 +156,76 @@ Para la identificación de los requisitos funcionales del sistema, se aplicaron 
 
 # Sección 3: User Story Mapping y Backlog del Producto
 ## Story Mapping:
-Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar en páginas externas como Canva o Miro.
+<img width="1064" height="828" alt="image" src="https://github.com/user-attachments/assets/5e5a0aa4-9dfd-4609-a05f-ad0a8caf5944" />
+
+Enlace para Mejor Visualización: https://miro.com/welcomeonboard/dTNReG9QajBweUVLQlNZWCtVM2QxNVZ1UDNDTktVKzd0MWY5a01GQnZxWmtySDVEV2FTejNMY0xuVGFvODRxbzNmMEtnOXQ3UG94NDZBUGtvMSszSHpYWEQzdzd5Y2dBbktndzBsOW1pZTE0K04vOGNLV1V1cnZmNzczMEs2WDB3VHhHVHd5UWtSM1BidUtUYmxycDRnPT0hdjE=?share_link_id=861997135247
+
 ## Backlog:
-Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la wiki.
-Deben ser al menos 20 historias de usuario, reunidas en épicas.
+<img width="1391" height="856" alt="image" src="https://github.com/user-attachments/assets/0995d64e-c3d5-4706-945b-89770f2cae1a" />
+
+Enlace del Backlog Estructurado: https://github.com/users/lhiguitab/projects/6
+
 ## Planeación Sprint 1:
-Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir:
-● Lista de tareas que se deben de cumplir
-● Criterios de aceptación
-● Estimación de esfuerzo
-● Responsable
+<img width="846" height="863" alt="image" src="https://github.com/user-attachments/assets/3536669a-5623-41e4-b2e2-acccd554588d" />
+
+Enlace del Backlog del Sprint 1: https://github.com/users/lhiguitab/projects/6/views/3?filterQuery=-status%3ATodo%2C"SPRINT+2"%2C"SPRINT+3"&groupedBy%5BcolumnId%5D=&visibleFields=%5B"Title"%2C"Assignees"%2C"Status"%2C"Labels"%5D
+
+### Descripción de las Historias de Usuario:
+#### HU01: Inicio de sesión seguro para líderes.
+Como líder, quiero iniciar sesión de forma segura para acceder a la plataforma.
+
+**Criterios de aceptación:**
+* El sistema debe validar usuario y contraseña contra la base de datos.
+* Debe permitir iniciar sesión solo con credenciales correctas.
+* Si las credenciales son inválidas, debe mostrar un mensaje de error claro.
+
+#### HU02: Visualización de negociadores asignados
+Como líder, quiero ver todos mis negociadores asignados al iniciar sesión, para comenzar mis evaluaciones.
+
+**Criterios de aceptación:**
+* Al iniciar sesión, se listan únicamente los negociadores asignados al líder.
+* La lista debe mostrar nombre, ID y estado de evaluaciones pendientes.
+* Si no tiene negociadores asignados, debe mostrar un mensaje informativo.
+
+#### HU03: Listado de evaluaciones pendientes por negociador.
+Como líder, quiero visualizar las evaluaciones pendientes por cada negociador, para saber cuál debo diligenciar.
+
+**Criterios de aceptación:**
+* Cada negociador debe mostrar el número de evaluaciones pendientes.
+* La lista de pendientes debe actualizarse automáticamente si se completa una evaluación.
+* Si no hay evaluaciones pendientes, debe indicarlo de manera visible.
+
+#### HU04: Inicio de evaluación de desempeño para negociador.
+Como líder, quiero iniciar una nueva evaluación para un negociador seleccionado, para analizar su desempeño.
+
+**Criterios de aceptación:**
+* Al hacer clic en un negociador, debe aparecer la opción "Iniciar evaluación".
+* El formulario de evaluación debe cargarse correctamente con sus indicadores.
+* No debe permitir iniciar la evaluación si ya existe una en progreso no completada.
+
+#### HU05: Visualización de indicadores históricos y actuales del negociador.
+Como líder, quiero ver los indicadores históricos y actuales del negociador en gráficas, para evaluar su progreso.
+
+**Criterios de aceptación:**
+* Se deben mostrar indicadores clave: conversión, recaudación, ausentismo, etc.
+* Debe existir un gráfico de tendencias de desempeño histórico.
+* La información debe provenir de Databricks en tiempo real.
+
+#### HU06: Consulta de última evaluación del negociador.
+Como líder, quiero consultar la última evaluación de un negociador antes de diligenciar una nueva, para tener contexto.
+
+**Criterios de aceptación:**
+* El sistema debe mostrar la última evaluación con fecha y puntaje.
+* Debe permitir visualizar comentarios o retroalimentación previa.
+* Si no hay evaluaciones previas, mostrar un mensaje indicando que será la primera.
+
+#### HU07: Diligenciamiento de evaluación del ser con escala 1-5.
+Como líder, quiero calificar preguntas de 1 a 5 durante la evaluación del ser, para dar una valoración objetiva.
+
+**Criterios de aceptación:**
+* Cada pregunta debe permitir seleccionar un valor del 1 al 5.
+* El sistema debe validar que todas las preguntas estén respondidas antes de enviar.
+* Al guardar, debe confirmarse que la evaluación fue registrada correctamente.
 
 # Sección 4: Diseño de la Arquitectura
 ## Alcance:
