@@ -221,8 +221,8 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 + Tiempo de respuesta esperado: < 3 segundos por carga de dashboard.
 * Disponibilidad esperada: 99%.
 * Seguridad:
-      * Autenticación OAuth2 con control por roles.
-      * Encriptación de datos sensibles (AES-256 para histórico de evaluaciones).
+> * Autenticación OAuth2 con control por roles.
+> * Encriptación de datos sensibles (AES-256 para histórico de evaluaciones).
 * Accesibilidad: Compatible con navegadores modernos y pantallas de escritorio.
 * Usabilidad: Interfaz intuitiva, con dashboards claros y botones destacados para evaluaciones.
 * Escalabilidad: Posibilidad de soportar 50 usuarios concurrentes si la empresa crece, y mayor flujo de datos. (A corto Plazo)
