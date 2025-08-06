@@ -295,6 +295,6 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 
 # Sección 5: Diseño de Interfaces
 ## Prototipo:
-Presentar un prototipo dinámico (tipo mockup-interactivo) que permita las primeras pruebas de aceptación por parte del usuario.
+[https://youtu.be/wC4WnIr2Nr8]
 ## Prueba de Prototipo:
 Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.
