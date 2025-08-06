@@ -295,6 +295,6 @@ Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos 
 
 # Sección 5: Diseño de Interfaces
 ## Prototipo:
-[https://youtu.be/wC4WnIr2Nr8]
+[Video Mockup](https://youtu.be/wC4WnIr2Nr8)
 ## Prueba de Prototipo:
 Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.
