@@ -182,21 +182,19 @@ El objetivo del MVP es poner en marcha la solución de forma funcional, aunque l
 
 ### **Resumen del Alcance del MVP**
 
-El MVP **permitirá a los líderes**:
+**El MVP de la aplicación web 360 permitirá:**
 
-* Ingresar de forma segura al sistema.
-* Visualizar un dashboard simple con indicadores de sus negociadores.
-* Registrar evaluaciones con criterios objetivos y subjetivos.
-* Consultar el histórico de evaluaciones previas.
-* Acceder a indicadores clave extraídos desde Databricks.
+* Autenticación de usuarios (líderes y administrativos) mediante OAuth2.
+* Visualización de dashboards personalizados según el rol del usuario.
+* Registro de evaluaciones con trazabilidad histórica por negociador.
+* Visualización de indicadores operativos en tiempo real desde Databricks.
+* Generación automática de retroalimentación mediante IA (OpenAI).
+* Exportación de resultados en PDF y Excel para reportes internos.
 
-**No se incluirán aún** funcionalidades avanzadas como:
+Fuera del alcance inicial:
 
-* Notificaciones automáticas.
-* Generación de retroalimentaciones con IA.
-* Exportaciones en PDF o Excel.
-* Accesibilidad certificada.
-* Escalado automatizado ni alta disponibilidad.
+* Aplicación móvil nativa (solo será web responsiva).
+* Integración con sistemas externos diferentes a Databricks y OpenAI.
 
 El MVP será suficiente para **validar el proceso de evaluación digital**, recolectar retroalimentación de los usuarios clave y establecer la base para iteraciones futuras del producto.
 
