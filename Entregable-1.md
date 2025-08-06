@@ -214,6 +214,18 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 | RNF09 | Exportación y backup               | Soporte para exportar datos e informes. Backups automáticos diarios de evaluaciones, logs y configuraciones clave.                            |
 | RNF10 | Soporte de carga y concurrencia    | El sistema debe soportar al menos 20 usuarios concurrentes y hasta 15 peticiones por segundo en horas pico sin fallos ni degradaciones.       |
 
+## Dimensiones del sistema:
+
+* Usuarios concurrentes esperados: 20 (11 líderes + área administrativa).
+* Peticiones promedio: ~100 consultas de dashboards y 20 evaluaciones diarias.
++ Tiempo de respuesta esperado: < 3 segundos por carga de dashboard.
+* Disponibilidad esperada: 99%.
+* Seguridad:
+      * Autenticación OAuth2 con control por roles.
+      * Encriptación de datos sensibles (AES-256 para histórico de evaluaciones).
+* Accesibilidad: Compatible con navegadores modernos y pantallas de escritorio.
+* Usabilidad: Interfaz intuitiva, con dashboards claros y botones destacados para evaluaciones.
+* Escalabilidad: Posibilidad de soportar 50 usuarios concurrentes si la empresa crece, y mayor flujo de datos. (A corto Plazo)
 
 ## Diagrama de Clases:
 Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.
