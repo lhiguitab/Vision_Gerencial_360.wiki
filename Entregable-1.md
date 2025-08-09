@@ -238,9 +238,9 @@ Un componente es una parte modular, que desempeña una función específica dent
 
 
 ## Diagrama de Componentes:
-Diagrama que muestre la solución arquitectónica del sistema.
-Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios.
 
+
+![architecture_diagram](https://github.com/user-attachments/assets/4a2c0db7-8601-44ab-9e63-81018d4ff569)
 
 ## Tecnologías a Emplear:
 | Herramienta / Plataforma                       | Nombre                                      | Descripción y Justificación                                                                                                                                                                                                         |
