@@ -262,4 +262,4 @@ Un componente es una parte modular, que desempeña una función específica dent
 ## Prototipo:
 [Video Mockup](https://youtu.be/wC4WnIr2Nr8)
 ## Prueba de Prototipo:
-Incluir una sesión con casos de pruebas iniciales para la aplicación, indicar si el usuario ha aceptado el diseño y el desarrollo.
+Al enseñarle el prototipo al gerente de estrategias y al gerente financiero y administrativo nos dan su aprovación con respecto al diseño y el desarrolo del prototipo. Les gustó mucho el prototipo interactivo en el cual se puede evidenciar gran parte de lo que será la funcionalidad de la aplicación. Las sugerencias que nos dieron fue poner el logo real de Vision Gerencial y agregar unos detalles a la vista del administrador.
