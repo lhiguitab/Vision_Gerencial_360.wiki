@@ -228,9 +228,7 @@ El MVP será suficiente para **validar el proceso de evaluación digital**, reco
 * Escalabilidad: Posibilidad de soportar 50 usuarios concurrentes si la empresa crece, y mayor flujo de datos. (A corto Plazo)
 
 ## Diagrama de Clases:
-Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada.
-Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.
-
+![WhatsApp Image 2025-08-10 at 5 20 28 PM](https://github.com/user-attachments/assets/4247e89a-3954-4db1-b403-d62125f9909b)
 
 ## Descripción de los Componentes:
 Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente.
