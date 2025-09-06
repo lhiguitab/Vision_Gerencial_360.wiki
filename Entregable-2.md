@@ -1,5 +1,11 @@
 # Sección 1: Resumen ejecutivo
 ## Descripción del negocio:
+Es una aplicación web inteligente que revoluciona la evaluación del desempeño
+en empresas de cobranza en Colombia. Abordamos la problemática de procesos manuales y subjetivos,
+la falta de trazabilidad en el desempeño, la ausencia de retroalimentación ágil, y las limitaciones en la
+toma de decisiones estratégicas. Nuestra solución centraliza datos operacionales en tiempo real con
+retroalimentación automatizada mediante inteligencia artificial, ofreciendo evaluaciones objetivas y
+personalizadas
 
 ## Fundadores/ Equipo de Gestión:
 
