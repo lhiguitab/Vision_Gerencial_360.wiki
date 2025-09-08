@@ -16,10 +16,26 @@ personalizadas
 - Integración con sistemas de datos en tiempo real.  
 
 ## Mercado Objetivo:
-Empresas de cobranza en Colombia que buscan optimizar la productividad de sus negociadores, mejorar la eficiencia operativa y tomar decisiones basadas en datos.  
+Nuestro mercado objetivo son empresas de cobranza en Colombia caracterizadas por:  
+- Alta rotación de personal.  
+- Necesidad de optimizar la productividad de negociadores.  
+- Requerimientos de trazabilidad y transparencia en la gestión.  
+
+**Debilidades del sector actual:** Uso de hojas de cálculo, retroalimentación lenta y falta de indicadores consolidados.  
+
+Esto posiciona a Visión Gerencial 360 como una solución altamente atractiva en un mercado en crecimiento.
 
 
 ## Competencia:
+- **Evaluar.com**: Evaluaciones 360° y clima laboral.  
+- **Performance Solutions**: Software y consultoría especializada.  
+- **Buk**: Plataforma integral de RRHH.  
+- **Soluciones manuales** (Excel y similares).  
+
+**Diferenciación de Vision Gerencial 360**:  
+- IA aplicada a retroalimentación personalizada.  
+- Integración de datos operacionales en tiempo real.  
+- Foco en empresas de cobranza, un nicho desatendido.  
 
 ## Objetivos a Corto y Largo Plazo:
 - **Corto plazo (1 año):** Desarrollar nuevas funcionalidades y expandirse a otros sectores.  
@@ -47,22 +63,47 @@ Consolidarse como la herramienta líder en evaluación de desempeño para empres
 # Sección 3: Análisis del Mercado
 
 ## Investigación de mercado:
+- Crecimiento del sector de cobranzas en Colombia.  
+- Alta rotación de personal → necesidad de mejorar la productividad.  
+- Tendencia hacia la digitalización y adopción de IA.  
 
 ## Segmentación del Mercado:
+**Buyer Personas identificados**:  
+1. **Gerente de Operaciones Innovador** – Busca optimizar la eficiencia operativa.  
+2. **Directora de Recursos Humanos Estratégica** – Quiere procesos justos, objetivos y motivacionales.  
+3. **Dueño de Empresa de Cobranza** – Necesita rentabilidad, competitividad y control.  
 
 ## Clientes Objetivo:
+- Empresas de cobranza medianas y grandes (50+ negociadores).  
+- Empresas con procesos manuales o poco objetivos.  
+- Organizaciones que buscan trazabilidad y retroalimentación en tiempo real.  
 
 ## Análisis de Competencia:
+**Comparativa de competidores principales**:  
 
+| Atributo        | Vision Gerencial 360 | Evaluar.com | Performance Solutions | Buk | Soluciones Manuales |
+|-----------------|----------------------|-------------|------------------------|-----|----------------------|
+| Calidad         | Superior             | Media       | Alta                   | Media | Baja |
+| Innovación      | Superior             | Media       | Media                  | Media | Baja |
+| Diferenciación  | IA y datos en tiempo real | Personalización | Consultoría especializada | Integración RRHH | N/A |
+
+**Brechas:** Ningún competidor combina trazabilidad histórica con retroalimentación en tiempo real e IA, especialmente en cobranzas.  
 
 # Sección 4: Producto o servicio
 
 ## Descripción del Producto / Servicio
+Aplicación web que:  
+- Centraliza evaluaciones.  
+- Integra datos en tiempo real.  
+- Genera retroalimentación personalizada.  
+- Ofrece dashboards adaptados según rol.  
 
 ## Propuesta de Valor
+Evaluaciones objetivas, trazables y eficientes que aumentan la productividad, reducen costos administrativos y mejoran la toma de decisiones.  
 
 ## Ciclo de Vida del Producto
-
+- **Fase actual:** Crecimiento (3-5 años).  
+- **Próxima etapa:** Madurez, donde la innovación será clave para mantener ventaja.  
 
 # Sección 5: Implementación
 
