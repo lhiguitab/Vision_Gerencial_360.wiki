@@ -95,14 +95,24 @@ Estos valores se reflejan en la **cultura empresarial** a través de la prioriza
 # Sección 4: Producto o servicio
 
 ## Descripción del Producto / Servicio
-Aplicación web que:  
-- Centraliza evaluaciones.  
+Una aplicación web que:  
+- Centraliza y gestiona evaluaciones.  
 - Integra datos en tiempo real.  
-- Genera retroalimentación personalizada.  
-- Ofrece dashboards adaptados según rol.  
+- Ofrece dashboards personalizables según el rol.  
+- Genera retroalimentación personalizada y compromisos automáticos.  
+
+**Beneficios clave para el cliente:**  
+- Objetividad en evaluaciones.  
+- Mejora de la productividad de negociadores.  
+- Optimización de decisiones estratégicas.  
+- Reducción de carga administrativa.  
 
 ## Propuesta de Valor
-Evaluaciones objetivas, trazables y eficientes que aumentan la productividad, reducen costos administrativos y mejoran la toma de decisiones.  
+Visión Gerencial 360 se diferencia porque combina lo mejor de la objetividad de los datos con la personalización de la IA.  
+Esto permite resolver de forma concreta los problemas del cliente:  
+- Evitar la subjetividad.  
+- Garantizar retroalimentación inmediata y motivadora.  
+- Asegurar trazabilidad y transparencia. 
 
 ## Ciclo de Vida del Producto
 - **Fase actual:** Crecimiento (3-5 años).  
