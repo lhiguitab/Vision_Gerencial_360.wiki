@@ -23,13 +23,10 @@ Nuestro mercado objetivo son empresas de cobranza en Colombia caracterizadas por
 
 **Debilidades del sector actual:** Uso de hojas de cálculo, retroalimentación lenta y falta de indicadores consolidados.  
 
-Esto posiciona a Visión Gerencial 360 como una solución altamente atractiva en un mercado en crecimiento.
-
-
 ## Competencia:
-- **Evaluar.com**: Evaluaciones 360° y clima laboral.  
-- **Performance Solutions**: Software y consultoría especializada.  
-- **Buk**: Plataforma integral de RRHH.  
+- **Lattice**: plataforma avanzada de gestión de desempeño que permite realizar evaluaciones 360, establecer objetivos (OKRs) y generar retroalimentación continua.  
+- **CultureAmp**: Permite medir desempeño, cultura organizacional y compromiso. Tiene encuestas de 360 grados con dashboards avanzados.  
+- **15Five**: Plataforma para retroalimentación continua, seguimiento de desempeño y desarrollo del talento. Enfatiza las "conversaciones de mejora continua".  
 - **Soluciones manuales** (Excel y similares).  
 
 **Diferenciación de Vision Gerencial 360**:  
@@ -84,11 +81,11 @@ Estos valores se reflejan en la **cultura empresarial** a través de la prioriza
 ## Análisis de Competencia:
 **Comparativa de competidores principales**:  
 
-| Atributo        | Vision Gerencial 360 | Evaluar.com | Performance Solutions | Buk | Soluciones Manuales |
+| Atributo        | Vision Gerencial 360 | Lattice | CultureAmp | 15Five | Soluciones Manuales |
 |-----------------|----------------------|-------------|------------------------|-----|----------------------|
 | Calidad         | Superior             | Media       | Alta                   | Media | Baja |
 | Innovación      | Superior             | Media       | Media                  | Media | Baja |
-| Diferenciación  | IA y datos en tiempo real | Personalización | Consultoría especializada | Integración RRHH | N/A |
+| Diferenciación  | IA y datos en tiempo real | orientada a grandes corporativos con estructuras de OKRs | centrado en temas de clima organizacional | Centrada en desarrollo humano | N/A |
 
 **Brechas:** Ningún competidor combina trazabilidad histórica con retroalimentación en tiempo real e IA, especialmente en cobranzas.  
 
