@@ -10,19 +10,20 @@ personalizadas
 ## Fundadores/ Equipo de Gestión:
 
 ## Productos/ Servicios:
-* Plataforma de evaluación del desempeño.
+- Plataforma de evaluación del desempeño.  
+- Dashboards diferenciados por rol.  
+- Retroalimentación automatizada mediante IA.  
+- Integración con sistemas de datos en tiempo real.  
 
-* Dashboards diferenciados por rol.
-
-* Retroalimentación automatizada mediante IA.
-
-* Integración con sistemas de datos en tiempo real.
 ## Mercado Objetivo:
+Empresas de cobranza en Colombia que buscan optimizar la productividad de sus negociadores, mejorar la eficiencia operativa y tomar decisiones basadas en datos.  
+
 
 ## Competencia:
 
 ## Objetivos a Corto y Largo Plazo:
-
+- **Corto plazo (1 año):** Desarrollar nuevas funcionalidades y expandirse a otros sectores.  
+- **Largo plazo (5 años):** Ser una plataforma reconocida en evaluación de desempeño en Latinoamérica. 
 
 # Sección 2: Descripción del Negocio
 
