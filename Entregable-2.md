@@ -44,8 +44,7 @@ Esto posiciona a Visión Gerencial 360 como una solución altamente atractiva en
 # Sección 2: Descripción del Negocio
 
 ## Historia y Antecedentes:
-Visión Gerencial 360 surge como respuesta a la falta de objetividad y trazabilidad en la evaluación de negociadores de cobranza. Actualmente se encuentra en fase de prototipo funcional, validado en 2 empresas.  
-
+Visión Gerencial 360 surge como respuesta a la falta de objetividad y trazabilidad en la evaluación de negociadores de cobranza. Actualmente se encuentra en fase de prototipo funcional, validado con la empresa de cobranzas Vision Gerencial.  
 
 ## Misión:
 Potenciar el rendimiento de las empresas de cobranza mediante una plataforma de evaluación que combine datos operacionales en tiempo real con retroalimentación automatizada por IA.  
@@ -55,28 +54,32 @@ Consolidarse como la herramienta líder en evaluación de desempeño para empres
 
 
 ## Valores:
-- Innovación.  
-- Transparencia.  
-- Mejora continua.  
-- Compromiso con datos objetivos.  
+- **Innovación:** Uso de IA y datos en tiempo real.  
+- **Transparencia:** Procesos objetivos y medibles.  
+- **Mejora continua:** Retroalimentación constante para crecimiento de equipos.  
+- **Compromiso:** Generar valor real y sostenible para las empresas.  
+
+Estos valores se reflejan en la **cultura empresarial** a través de la priorización de datos objetivos sobre percepciones subjetivas.
 
 # Sección 3: Análisis del Mercado
 
 ## Investigación de mercado:
-- Crecimiento del sector de cobranzas en Colombia.  
-- Alta rotación de personal → necesidad de mejorar la productividad.  
-- Tendencia hacia la digitalización y adopción de IA.  
+- El sector de cobranzas en Colombia está en crecimiento, impulsado por el aumento del crédito y la necesidad de gestionar carteras vencidas.  
+- Las empresas enfrentan alta rotación de personal y buscan soluciones digitales para aumentar eficiencia.  
+- El mercado de software de gestión de RRHH en Colombia proyecta un crecimiento anual del 8% en los próximos cinco años.  
 
 ## Segmentación del Mercado:
-**Buyer Personas identificados**:  
-1. **Gerente de Operaciones Innovador** – Busca optimizar la eficiencia operativa.  
-2. **Directora de Recursos Humanos Estratégica** – Quiere procesos justos, objetivos y motivacionales.  
-3. **Dueño de Empresa de Cobranza** – Necesita rentabilidad, competitividad y control.  
-
-## Clientes Objetivo:
 - Empresas de cobranza medianas y grandes (50+ negociadores).  
 - Empresas con procesos manuales o poco objetivos.  
-- Organizaciones que buscan trazabilidad y retroalimentación en tiempo real.  
+- Organizaciones que buscan trazabilidad y retroalimentación en tiempo real. 
+
+## Clientes Objetivo:
+**Buyer Personas** identificados:  
+1. **Gerente de Estrategias (Luis Cano, Vision Gerencial):** Busca optimizar equipos con datos en tiempo real.  
+
+2. **Dueño de empresa de cobranza, gerente financiero y administrativo (Wilson Arcila, Vision Gerencial):** Requiere evaluaciones objetivas, reducción de rotación y desarrollo del talento.  
+
+3. **Dueño y socio de Empresa de Cobranza (Luis Grisales, Vision Gerencial):** Busca rentabilidad, eficiencia y liderazgo en el mercado.  
 
 ## Análisis de Competencia:
 **Comparativa de competidores principales**:  
