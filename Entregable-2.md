@@ -23,16 +23,26 @@ Empresas de cobranza en Colombia que buscan optimizar la productividad de sus ne
 
 ## Objetivos a Corto y Largo Plazo:
 - **Corto plazo (1 año):** Desarrollar nuevas funcionalidades y expandirse a otros sectores.  
-- **Largo plazo (5 años):** Ser una plataforma reconocida en evaluación de desempeño en Latinoamérica. 
+- **Largo plazo (5 años):** Ser una plataforma reconocida en evaluación de desempeño en Colombia. 
 
 # Sección 2: Descripción del Negocio
 
 ## Historia y Antecedentes:
+Visión Gerencial 360 surge como respuesta a la falta de objetividad y trazabilidad en la evaluación de negociadores de cobranza. Actualmente se encuentra en fase de prototipo funcional, validado en 2 empresas.  
 
-## Misión y Visión:
+
+## Misión:
+Potenciar el rendimiento de las empresas de cobranza mediante una plataforma de evaluación que combine datos operacionales en tiempo real con retroalimentación automatizada por IA.  
+
+## Visión:
+Consolidarse como la herramienta líder en evaluación de desempeño para empresas de cobranza en Colombia.  
+
 
 ## Valores:
-
+- Innovación.  
+- Transparencia.  
+- Mejora continua.  
+- Compromiso con datos objetivos.  
 
 # Sección 3: Análisis del Mercado
 
