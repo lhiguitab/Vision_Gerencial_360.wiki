@@ -10,7 +10,13 @@ personalizadas
 ## Fundadores/ Equipo de Gestión:
 
 ## Productos/ Servicios:
+* Plataforma de evaluación del desempeño.
 
+* Dashboards diferenciados por rol.
+
+* Retroalimentación automatizada mediante IA.
+
+* Integración con sistemas de datos en tiempo real.
 ## Mercado Objetivo:
 
 ## Competencia:
