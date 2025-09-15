@@ -141,6 +141,32 @@ El cronograma se organiza en fases trimestrales para el primer año y proyeccion
 **Año 2 – Escalamiento**
 - Ampliación del equipo técnico y comercial.  
 - Desarrollo de nuevas funcionalidades (ej. integración con CRMs o Power BI).  
+
 ## Hitos Clave
+Los hitos definidos son medibles y alcanzables:
+
+1. **MVP finalizado y probado** – Mes 2.  
+   *Entregable:* Versión estable lista para pruebas piloto.  
+
+2. **Pruebas piloto en 2 empresas de cobranza** – Mes 4.  
+   *Entregable:* Informe de validación con feedback y métricas de uso.
+
+3. **10 clientes activos** – Mes 12.  
+   *Indicador:* Retención del 80% de los clientes adquiridos.  
 
 ## Recursos Necesarios
+**Humanos**
+- Año 1:  
+  - 1 desarrollador full-stack (mantener y evolucionar el MVP).  
+  - 1 especialista en IA (optimización de algoritmos de retroalimentación).  
+  - 1 persona en marketing digital y ventas.  
+  - 1 project manager (puede ser parte del equipo fundador).  
+- Año 2: Ampliación a 2 desarrolladores adicionales y 1 ejecutivo comercial.  
+
+**Tecnológicos**
+- Servidores en la nube (AWS/Azure) con escalabilidad básica.  
+- Herramientas de desarrollo y colaboración.  
+- Licencias para bases de datos e integraciones.
+
+**Justificación**
+Cada recurso está planeado de forma incremental: se comienza con un equipo pequeño y costos moderados, y se escala conforme aumentan los clientes y los ingresos. Esto reduce riesgos y hace viable el crecimiento del proyecto.
