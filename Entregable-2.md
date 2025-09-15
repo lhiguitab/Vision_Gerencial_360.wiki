@@ -118,7 +118,29 @@ Esto permite resolver de forma concreta los problemas del cliente:
 # Sección 5: Implementación
 
 ## Cronograma
+El cronograma se organiza en fases trimestrales para el primer año y proyecciones generales hasta el tercer año. Cada etapa tiene tareas específicas, responsables y plazos realistas.
 
+**Año 1 – Validación y Primeros Clientes**
+- **Mes 1-2:**  
+  - Finalización del MVP (dashboards y retroalimentación IA básica).  
+  - Pruebas internas de calidad.  
+- **Mes 3-4:**  
+  - Pruebas piloto en Vision Gerencial, empresa de cobranza (validación funcional y de usabilidad).  
+  - Ajustes según retroalimentación de usuario.  
+- **Mes 5-6:**  
+  - Diseño de identidad visual, página web y material comercial.  
+  - Estrategia de marketing digital inicial (LinkedIn, correo directo).  
+- **Mes 7-9:**  
+  - Lanzamiento comercial oficial.  
+  - Captación de 5 clientes pagos iniciales.  
+- **Mes 10-12:**  
+  - Estabilización del producto en producción.  
+  - Incorporación de reportes automáticos y mejoras de seguridad.  
+  - Meta: cerrar el año con **10 clientes activos**.
+
+**Año 2 – Escalamiento**
+- Ampliación del equipo técnico y comercial.  
+- Desarrollo de nuevas funcionalidades (ej. integración con CRMs o Power BI).  
 ## Hitos Clave
 
 ## Recursos Necesarios
