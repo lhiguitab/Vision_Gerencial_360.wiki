@@ -170,3 +170,4 @@ Los hitos definidos son medibles y alcanzables:
 
 **Justificación**
 Cada recurso está planeado de forma incremental: se comienza con un equipo pequeño y costos moderados, y se escala conforme aumentan los clientes y los ingresos. Esto reduce riesgos y hace viable el crecimiento del proyecto.
+
