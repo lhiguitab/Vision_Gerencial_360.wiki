@@ -197,4 +197,13 @@ Cada recurso está planeado de forma incremental: se comienza con un equipo pequ
 | CP_HU07_02 | HU07 Evaluación ser (1-5)    | Validar que no se pueda enviar sin responder todas las preguntas  | Evaluación incompleta                            | 1. Abrir evaluación.<br>2. Dejar una pregunta vacía.<br>3. Presionar **Enviar**.               | Pregunta sin respuesta                 | Sistema bloquea envío y muestra mensaje: *"Responde todas las preguntas"*.         | Aprobado |
 | CP_HU07_03 | HU07 Evaluación ser (1-5)    | Validar confirmación al guardar evaluación                       | Evaluación completada                            | 1. Completar evaluación.<br>2. Presionar **Enviar**.                                           | Respuestas completas                  | Mensaje de confirmación: *"La evaluación fue registrada correctamente"*.           | Aprobado |
 
+## Evidencias de ejecución de Casos de Pruebas Funcionales
+
+* HU01: Inicio de sesión seguro para líderes
+1. Debe permitir iniciar sesión solo con credenciales correctas.
+2. Si las credenciales son inválidas, debe mostrar un mensaje de error claro.
+<img width="1365" height="535" alt="image" src="https://github.com/user-attachments/assets/c4f01fbc-e8c1-4358-b8af-ef2420b9549c" />
+
+* HU02: Visualización de negociadores asignados
+1.
 
