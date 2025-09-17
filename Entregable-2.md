@@ -172,6 +172,50 @@ Los hitos definidos son medibles y alcanzables:
 Cada recurso está planeado de forma incremental: se comienza con un equipo pequeño y costos moderados, y se escala conforme aumentan los clientes y los ingresos. Esto reduce riesgos y hace viable el crecimiento del proyecto.
 
 ***
+# Sección 6. Checklist de Calidad del Software
+
+## 1. Estándares de nombramiento
+**Estándar seguido:**  
+Se siguen las convenciones oficiales del framework **Django (Python)**:  
+- Variables y funciones en 'snake_case'.  
+- Clases en 'PascalCase'.  
+- Constantes en 'MAYÚSCULAS_CON_GUIONES_BAJOS'.  
+- Archivos y módulos en minúscula con guiones bajos.  
+
+**Justificación:**  
+- Este estándar está alineado con la **PEP8 (Python Enhancement Proposal 8)**, guía oficial de estilo para Python.  
+- Es reconocido y adoptado por la comunidad de Django y Python.  
+- Mejora la legibilidad, la mantenibilidad y facilita la revisión por pares.  
+
+
+## 2. Análisis estático de código
+**Herramienta usada:**  
+- 'flake8' como herramienta principal de análisis estático de código.  
+- 'black' como formateador automático para mantener consistencia estética.  
+
+**Configuración e integración:**  
+- 'flake8' configurado en el archivo `setup.cfg` para verificar longitud de líneas, importaciones y estilos.  
+- 'black' usado en modo estricto, asegurando que todo commit pase por formateo automático.  
+- Integración en **GitHub Actions** para ejecutar chequeos automáticamente en cada 'pull request'.  
+
+**Justificación:**  
+- 'flake8' detecta errores comunes y malas prácticas antes de ejecutar el proyecto.  
+- 'black' garantiza un formato consistente sin discusiones de estilo en el equipo.  
+
+## 3. Extras
+
+### Estrategia de branching
+- Estrategia usada: **GitHub Flow**.  
+  - Se crea una rama por feature.  
+  - Cada 'pull request' debe pasar por revisión de pares y por el pipeline antes de fusionarse a `main`.  
+
+**Justificación:**  
+GitHub Flow es simple, ágil y se adapta bien al ritmo de trabajo del equipo.  
+
+### Seguridad
+- Se usa 'bandit' como herramienta de análisis de seguridad para Python.  
+- Se ejecuta en el pipeline y genera reportes de vulnerabilidades.  
+***
 
 # Sección 7. Casos de pruebas (CP)
 
