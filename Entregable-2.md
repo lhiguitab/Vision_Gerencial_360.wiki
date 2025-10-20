@@ -249,5 +249,41 @@ GitHub Flow es simple, ágil y se adapta bien al ritmo de trabajo del equipo.
 <img width="1365" height="535" alt="image" src="https://github.com/user-attachments/assets/c4f01fbc-e8c1-4358-b8af-ef2420b9549c" />
 
 * HU02: Visualización de negociadores asignados
-1.
+1. Debe mostrar a todos los negociadores asignados para ese lider en especifico.
+2. Si no hay negociadores asignados, debe mostrar un mensaje claro que lo muestre.
+<img width="1147" height="600" alt="image" src="https://github.com/user-attachments/assets/25e6a4fb-f0f8-4803-9b99-c1edf5d2b7ff" />
+
+* HU03: Evaluaciones pendientes negociadores
+1. Verificar conteo de evaluaciones pendientes
+2. Validar mensaje cuando no hay pendientes
+<img width="1219" height="291" alt="image" src="https://github.com/user-attachments/assets/7829d2d5-da08-4eb3-aaf8-edc1b070f60a" />
+
+
+* HU04: Iniciar evaluación 
+1. Verificar opción "Iniciar evaluación" disponible para lideres con sus negociadores asignados.
+2. Validar que se carga el formulario de evaluación.
+3. Evitar iniciar nueva si ya existe en curso.
+<img width="1127" height="864" alt="image" src="https://github.com/user-attachments/assets/2fab6f56-308b-499b-95de-60aa2aaf027d" />
+
+* HU05: Indicadores negociadores
+1. Verificar visualización de indicadores actuales.
+2. Validar gráfico de tendencias históricas.
+<img width="859" height="755" alt="image" src="https://github.com/user-attachments/assets/4c70a541-5f40-4d76-ade9-f7c07a0f2c7c" />
+
+* HU06: Última evaluación
+1. Verificar visualización de la última evaluación.
+2. Validar mensaje cuando no hay evaluaciones previas.
+<img width="1275" height="203" alt="image" src="https://github.com/user-attachments/assets/94212b9d-08cf-4344-afd7-6b6a22e348e2" />
+
+* HU07: Última evaluación
+1. Verificar que cada pregunta pueda calificarse de 1 a 5.
+2. Validar que no se pueda enviar sin responder todas las preguntas
+3. Validar confirmación al guardar evaluación
+<img width="1214" height="893" alt="image" src="https://github.com/user-attachments/assets/6eafc2f8-6d7b-4d50-8ee8-57ef629f3c49" />
+
+
+
+
+
+
 
