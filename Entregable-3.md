@@ -33,7 +33,7 @@ Su objetivo es **optimizar los procesos internos** de seguimiento y evaluación 
 - **Administradores de área comercial**  
 - **Gerentes internos de Visión Gerencial**
 
-> El sistema está **planeado netamente para uso interno**, fortaleciendo la cultura de medición y mejora continua dentro de la organización.
+> El sistema está **planeado netamente para uso interno**, fortaleciendo la cultura de medición y mejora continua dentro de la organización. Tomando decisiones basados en datos para reducir riesgos.
 
 ### Estrategia de marketing interno
 
