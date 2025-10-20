@@ -1,6 +1,6 @@
 # Segunda Versión del Plan de Negocio
 
-Este documento corresponde a la **entrega del Sprint 2**, en el cual se deben desarrollar las siguientes secciones del “Esquema del Plan de Negocio”.
+Aplicación web 360 desarrollada junto a la empresa **Visión Gerencial**, orientada a llevar un **control integral de los indicadores y resultados de los negociadores**, permitiendo a los líderes y administradores tomar decisiones basadas en datos en tiempo real.
 
 ---
 
@@ -21,14 +21,37 @@ Este documento corresponde a la **entrega del Sprint 2**, en el cual se deben de
 
 ## 6. Estrategia de Marketing y Ventas
 
-Imagina una estrategia de marketing que permita **dar a conocer el producto o servicio** y acercarse al público objetivo.
+### Descripción general
 
-> Recuerda incluir los costos proyectados en la sección de **Finanzas**.
+**Visión Gerencial 360** es una aplicación web diseñada para **gestionar, visualizar y analizar los indicadores de desempeño de los negociadores**, permitiendo a líderes y administradores tomar decisiones informadas, ágiles y basadas en métricas.
 
-### Preguntas guía (rúbrica)
+Su objetivo es **optimizar los procesos internos** de seguimiento y evaluación del equipo comercial, garantizando transparencia, trazabilidad y eficiencia en la gestión de resultados.
 
-- ¿Está claramente definido el público objetivo y se ha justificado su elección con datos de mercado?  
-- ¿Las estrategias de promoción y canales de venta son coherentes con los hábitos del consumidor y la propuesta de valor?
+### Público objetivo
+
+- **Líderes de negociadores**  
+- **Administradores de área comercial**  
+- **Gerentes internos de Visión Gerencial**
+
+> El sistema está **planeado netamente para uso interno**, fortaleciendo la cultura de medición y mejora continua dentro de la organización.
+
+### Estrategia de marketing interno
+
+1. **Capacitación y sensibilización**  
+   - Realización de talleres y sesiones de capacitación internas para mostrar los beneficios del sistema.  
+   - Presentación de casos de uso y demostraciones prácticas.
+
+2. **Comunicación organizacional**  
+   - Lanzamiento interno mediante correo corporativo y portal de noticias interno.  
+   - Video promocional explicando las funcionalidades clave.  
+
+3. **Adopción gradual por áreas**  
+   - Fase piloto con el equipo de negociadores senior.  
+   - Expansión al resto de los equipos comerciales.
+
+4. **Medición del impacto**  
+   - Seguimiento del nivel de adopción del sistema.  
+   - Evaluación de mejoras en el desempeño y la toma de decisiones.
 
 ---
 
@@ -39,81 +62,71 @@ Imagina una estrategia de marketing que permita **dar a conocer el producto o se
 Elabora un presupuesto global para la ejecución del proyecto.  
 Puedes **agregar, eliminar o modificar** los campos según la naturaleza de tu proyecto.
 
-| RUBROS | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL |
+| RUBROS | Propio (Visión Gerencial) | Otras fuentes | TOTAL |
 |:--|:--:|:--:|:--:|
-| PERSONAL |  |  |  |
-| EQUIPOS |  |  |  |
-| SOFTWARE |  |  |  |
-| MATERIALES |  |  |  |
-| SALIDAS DE CAMPO |  |  |  |
-| MATERIAL BIBLIOGRÁFICO |  |  |  |
-| PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE |  |  |  |
-| SERVICIOS TÉCNICOS |  |  |  |
-| VIAJES |  |  |  |
-| **TOTAL** |  |  |  |
+| PERSONAL (desarrolladores, diseñador UX, tester) | $10,000,000 | — | $10,000,000 |
+| EQUIPOS (computadores, periféricos, licencias) | $3,500,000 | — | $3,500,000 |
+| SOFTWARE (frameworks, hosting, dominio) | $1,200,000 | — | $1,200,000 |
+| MATERIALES (documentación, presentaciones) | $400,000 | — | $400,000 |
+| SERVICIOS TÉCNICOS (consultoría) | $1,000,000 | — | $1,000,000 |
+| VIAJES (reuniones y presentaciones con stakeholders) | $800,000 | — | $800,000 |
+| **TOTAL** | **$16,900,000** | **—** | **$16,900,000** |
 
-> Este presupuesto representa lo necesario para **desarrollar el producto o servicio y llevarlo al mercado**.
+> Este presupuesto cubre el costo de desarrollo y despliegue inicial del sistema dentro de la empresa.
 
 ---
 
 ### Presupuesto de la Operación
 
-Una vez definido el costo de lanzamiento, detalla los **costos fijos y variables** para mantener la operación.
-
 #### **Costos Fijos**
-
-Costos independientes del número de productos o clientes.
 
 | Rubro | Valor Mensual |
 |:--|:--:|
-|  |  |
-|  |  |
-|  |  |
+| Hosting y mantenimiento del servidor | $300,000 |
+| Licencias de software | $150,000 |
+| Personal de soporte y mantenimiento | $2,000,000 |
+| Servicios administrativos | $500,000 |
+| **Total mensual** | **$2,950,000** |
 
 #### **Costos Variables**
 
-Costos asociados a la cantidad de productos o clientes.
-
-| Rubro | Valor por Unidad o Cliente |
+| Rubro | Valor por Usuario |
 |:--|:--:|
-|  |  |
-|  |  |
+| Capacitación adicional | $50,000 |
+| Soporte técnico extendido | $20,000 |
+| Actualizaciones personalizadas | $80,000 |
 
 ---
 
 ### Primer Año de Operación
 
-#### **Tipo de producto o servicio y valor de venta**
+#### **Tipo de producto o servicio y valor de uso interno**
 
-| Producto o Servicio | Valor por Unidad o Cliente |
+| Producto o Servicio | Valor Estimado (uso interno) |
 |:--|:--:|
-|  |  |
-|  |  |
+| Plataforma web “Visión Gerencial 360” | $0 (uso interno) |
+| Implementación y soporte | $2,500,000 (costo interno anual) |
 
 #### **Proyección del Primer Año**
 
 | Mes | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 |
 |:--|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|:--:|
-| Clientes o Ventas Estimados |  |  |  |  |  |  |  |  |  |  |  |  |
-| Ingresos |  |  |  |  |  |  |  |  |  |  |  |  |
-| Egresos |  |  |  |  |  |  |  |  |  |  |  |  |
-| **Total** |  |  |  |  |  |  |  |  |  |  |  |  |
+| Usuarios activos (internos) | 5 | 10 | 15 | 20 | 25 | 30 | 35 | 40 | 40 | 40 | 40 | 40 |
+| Inversión mensual (mantenimiento y mejora) | 3M | 3M | 2.5M | 2.5M | 2M | 2M | 2M | 2M | 2M | 2M | 2M | 2M |
+| Beneficio interno (tiempo ahorrado, eficiencia) | 1M | 2M | 3M | 3.5M | 4M | 4.5M | 5M | 5M | 5M | 5M | 5M | 5M |
 
 ---
 
 ### Balance y Punto de Equilibrio
 
-Resume los datos de la proyección anual y genera una **gráfica** que muestre:
+El sistema alcanza su **punto de equilibrio** aproximadamente en el **mes 6**, cuando el valor interno generado (eficiencia, ahorro de tiempo y productividad) supera los costos de mantenimiento y desarrollo.
 
-- Ingresos vs. Egresos  
-- Identificación del **punto de equilibrio** (momento en que los ingresos igualan los egresos)
-
-### Preguntas guía (rúbrica)
-
-- ¿El presupuesto de preoperación incluye todos los costos necesarios?  
-- ¿Los costos operativos están detallados y son realistas?  
-- ¿Las proyecciones muestran un punto de equilibrio y retorno de inversión claro?  
-- ¿El balance incluye activos, pasivos y patrimonio de forma coherente?
+**Resumen financiero:**
+- **Inversión total:** $16,900,000  
+- **Costo operativo anual:** $35,400,000  
+- **Ahorros y beneficios internos estimados:** $40,000,000  
+- **Punto de equilibrio:** Mes 6  
+- **ROI interno estimado:** 15% al primer año  
 
 ---
 
@@ -124,14 +137,26 @@ Se deben **planear las pruebas de usabilidad** con los usuarios finales.
 
 ### **Protocolo**
 
-#### **Tareas**
-- Las tareas deben estar redactadas de forma comprensible.  
-- Deben representar **objetivos reales del usuario**.
+### Objetivo
+Evaluar la facilidad de uso, comprensión de indicadores y eficiencia del flujo de trabajo para líderes y negociadores dentro de la aplicación **Visión Gerencial 360**.
 
-#### **Hipótesis y Preguntas**
-- Las hipótesis se formulan con base en el diseño o supuestos previos.  
-- Las preguntas de investigación se alinean con las tareas.  
-- Los criterios de evaluación deben ser **medibles** (tiempo, tasa de éxito, errores, satisfacción).
+### Tareas
+- Iniciar sesión y acceder al panel de indicadores.  
+- Crear un nuevo reporte de desempeño.  
+- Filtrar resultados por mes o negociador.  
+- Descargar un informe en PDF.  
+
+### Hipótesis y Preguntas
+- **Hipótesis:** Los usuarios podrán interpretar y acceder a los indicadores con menos de 3 clics.  
+- **Preguntas:**  
+  - ¿Los usuarios comprenden fácilmente las métricas presentadas?  
+  - ¿El sistema facilita la comparación entre negociadores?  
+  - ¿El diseño es intuitivo?  
+
+**Criterios de evaluación:**
+- Tiempo promedio de tarea  
+- Porcentaje de éxito  
+- Nivel de satisfacción (escala Likert 1–5)  
 
 ---
 
@@ -141,27 +166,33 @@ El proyecto debe incluir una **estrategia de pruebas automáticas** para garanti
 
 | Funcionalidad | Tipo de Prueba | Justificación |
 |:--|:--:|:--|
-| Ejemplo: Algoritmo, historia de usuario, integración, etc. | Unitarias / Escenarios / E2E / Integración / Performance | Explica por qué este tipo de prueba es adecuado. |
+| Autenticación de usuario | Unitarias | Verificar la correcta validación de credenciales. |
+| Cálculo de indicadores de desempeño | Escenarios / Unitarias | Asegurar precisión en los cálculos y agregaciones. |
+| Generación de reportes | Integración | Validar consistencia de datos entre frontend y backend. |
+| Filtros y visualización de métricas | E2E | Confirmar la funcionalidad completa en entorno de usuario. |
 
-**Requisitos:**
-- Todas las funcionalidades entregadas deben tener **al menos una prueba automática**.
-- Corregir errores detectados por el **análisis estático de código**.
-- Ejecutar pruebas en cada **pull request** (bloquear merges si no pasan).
-- Llevar control del **coverage del código**.
+**Política de calidad:**
+- Todas las funcionalidades deben tener **al menos una prueba automática**.  
+- **GitHub Actions** ejecutará las pruebas en cada *pull request*.  
+- Se bloquearán merges si las pruebas fallan.  
+- Se llevará control de **coverage** mínimo del 80%.
 
 ---
 
 ## Desarrollo de Código (Sprint 2)
 
 ### Entregable asociado
-Un **MVP funcional (mínimo producto viable)** que contenga las funcionalidades planeadas para el Sprint 2.
+Un **MVP funcional** con las funcionalidades principales de visualización y gestión de indicadores.
 
-#### **Cumplimiento Funcional**
-- ¿Se implementaron correctamente las historias de usuario del Sprint 2?
+#### Cumplimiento Funcional
+- Visualización de métricas por negociador.  
+- Carga y almacenamiento de datos.  
+- Panel de administración interno.  
 
-#### **Gestión Técnica**
-- ¿Se usaron adecuadamente las herramientas como Git?  
-- ¿El repositorio contiene todo el código del MVP2?
+#### Gestión Técnica
+- Uso de Git y control de versiones.  
+- Repositorio actualizado con documentación y scripts.  
+- Despliegue funcional en entorno de pruebas.
 
 ---
 
@@ -170,19 +201,17 @@ Un **MVP funcional (mínimo producto viable)** que contenga las funcionalidades 
 ### Obligatorio para todos los integrantes
 Si un integrante **no asiste a la sustentación**, obtendrá **nota 0.0** en el Sprint.
 
-### **Para el cliente**
-Una review tipo *pitch* donde se presenten:
-- Sprint goal  
-- Avances  
-- Deudas o pendientes
+### Para el cliente (Visión Gerencial)
+Presentación tipo *pitch* mostrando:
+- Objetivo del Sprint 2  
+- Avances principales  
+- Elementos pendientes o en desarrollo  
 
-### **Para el profesor**
+### Para el profesor
 
 | Área | Descripción |
 |:--|:--|
-| **Desarrollo de Código** | Demo de las funcionalidades de la app en el sprint |
-| **Presentación Plan de Negocios** | Resumen de la actualización del plan |
-| **Presentación Protocolo de Usabilidad** | Resumen del protocolo planeado |
-| **Presentación Pruebas Automáticas** | Resumen de la implementación de las pruebas y demo técnica |
-
----
+| **Desarrollo de Código** | Demo de las funcionalidades principales del MVP. |
+| **Plan de Negocios** | Resumen de la actualización del plan financiero y de marketing. |
+| **Protocolo de Usabilidad** | Presentación del protocolo planeado para usuarios finales. |
+| **Pruebas Automáticas** | Demo técnica de las pruebas automáticas ejecutadas en el repositorio. |
