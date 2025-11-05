@@ -42,6 +42,27 @@
 3. El porcentaje debe almacenarse junto con la evaluación en el histórico.
 <img width="508" height="174" alt="image" src="https://github.com/user-attachments/assets/deafe76b-2db0-41a3-9a1e-76af64fba8ff" />
 
+## HU09: Generación de sugerencias automáticas con IA
+1. Si el porcentaje es alto, debe sugerir felicitaciones; si es bajo, compromisos.
+2. Las sugerencias deben generarse automáticamente mediante IA.
+3. Debe permitir descargar el documento con la sugerencia.
+<img width="374" height="97" alt="image" src="https://github.com/user-attachments/assets/09d54a74-bdb0-4666-a0d6-66ec4b1ec249" />
+<img width="1129" height="76" alt="image" src="https://github.com/user-attachments/assets/b4977c32-6998-4385-b450-0fa394139f5b" />
+<img width="1120" height="108" alt="image" src="https://github.com/user-attachments/assets/57e83c1b-8e51-460b-9577-9e5f3fdb3888" />
+
+## HU10: Exportación de evaluación final en PDF
+1. Verificar que exista un botón para exportar la evaluación en PDF.
+2. El PDF debe contener indicadores, porcentaje y retroalimentación.
+<img width="374" height="100" alt="image" src="https://github.com/user-attachments/assets/00240c4a-1505-4376-ac99-6da3cdfa356c" />
+<img width="615" height="463" alt="image" src="https://github.com/user-attachments/assets/94c568f2-6366-4003-9cab-d4e55f1317d4" />
+
+## HU11: Dashboard con promedios generales de desempeño
+1. El dashboard debe mostrar promedios generales actualizados automáticamente.
+2. Debe permitir filtrar por fecha o semestre.
+3. La información debe visualizarse en gráficos claros y legibles.
+<img width="1252" height="433" alt="image" src="https://github.com/user-attachments/assets/8fce478b-1ebd-45cb-b7b7-bd1a2801664a" />
+
+
 
 
 # Pruebas Automaticas de Software
