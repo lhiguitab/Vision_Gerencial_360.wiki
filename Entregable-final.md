@@ -73,7 +73,40 @@
 <img width="1065" height="220" alt="image" src="https://github.com/user-attachments/assets/8b7f09fb-724c-4bcf-beeb-b0a5a45f1473" />
 <img width="1581" height="116" alt="image" src="https://github.com/user-attachments/assets/cd1a748e-d9d4-459a-a86d-75e4447714f9" />
 
+## HU14: Gestión de desempeño semestral consolidado
+1. Se debe mostrar un tablero semestral con KPIs agregados de todos los líderes y negociadores.
+2. Debe mostrar alertas visuales si el desempeño global está por debajo del objetivo definido.
+<img width="1261" height="553" alt="image" src="https://github.com/user-attachments/assets/ef9b6ac8-5aa6-4370-82f5-f06232528670" />
 
+## HU15: Acceso de solo lectura a evaluaciones individuales
+1. Debe poder abrir cualquier evaluación sin opción de edición.
+2. Si intenta modificar, debe aparecer un mensaje indicando que es solo lectura.
+3. El acceso debe estar restringido según su rol de administrador.
+<img width="1083" height="831" alt="image" src="https://github.com/user-attachments/assets/11c4bedd-9162-4c1c-855c-250effaccaa8" />
+
+## HU17: Comparación de resultados entre líderes
+1. Se debe mostrar un gráfico comparativo de líderes por desempeño.
+2. Debe permitir seleccionar el rango de fechas para la comparación.
+3. Los datos deben estar ordenados automáticamente de mayor a menor.
+<img width="1242" height="478" alt="image" src="https://github.com/user-attachments/assets/29032b04-9723-477a-b52e-31e03a10b225" />
+
+## HU18: Acceso a histórico de evaluaciones y estadísticas generales
+1. El histórico debe mostrar todas las evaluaciones previas por líder y negociador.
+2. Debe permitir filtrar por fechas, líderes o negociadores.
+3. La información debe descargarse en Excel o PDF.
+<img width="1124" height="656" alt="image" src="https://github.com/user-attachments/assets/b16225c0-1d6a-456d-a33f-7da33da73548" />
+<img width="1090" height="858" alt="image" src="https://github.com/user-attachments/assets/e2e05b01-66ec-4b98-8eaa-6b3baf6b04c2" />
+
+## HU19: Visualización de acciones sugeridas por IA
+1. Debe diferenciar entre felicitaciones y compromisos.
+2. Debe mostrar la fecha y resultado que generó cada sugerencia.
+<img width="1118" height="225" alt="image" src="https://github.com/user-attachments/assets/d4e676b8-def9-4987-8043-a0a2065c2185" />
+
+## HU20: Monitoreo de cumplimiento de diligenciamiento por líder
+1. Debe mostrar el número de evaluaciones realizadas y pendientes por líder.
+2. Debe calcular el porcentaje de cumplimiento automáticamente.
+3. Si un líder tiene bajo cumplimiento, debe generar una alerta visual.
+<img width="1078" height="387" alt="image" src="https://github.com/user-attachments/assets/674873cc-6993-47f8-a26f-d8c14f23ba41" />
 
 
 # Pruebas Automaticas de Software
