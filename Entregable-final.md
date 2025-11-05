@@ -36,6 +36,14 @@
 3. Validar confirmación al guardar evaluación
 <img width="771" height="815" alt="image" src="https://github.com/user-attachments/assets/daf3bd78-610a-4641-929b-2efc2629ff60" />
 
+## HU08: Cálculo automático de porcentaje de desempeño
+1. Validar si el sistema calcula el porcentaje total.
+2. Verificar si el resultado se muestra en pantalla de manera clara y visual.
+3. El porcentaje debe almacenarse junto con la evaluación en el histórico.
+<img width="508" height="174" alt="image" src="https://github.com/user-attachments/assets/deafe76b-2db0-41a3-9a1e-76af64fba8ff" />
+
+
+
 # Pruebas Automaticas de Software
 
 # Pruebas de Usabilidad
