@@ -62,6 +62,17 @@
 3. La información debe visualizarse en gráficos claros y legibles.
 <img width="1252" height="433" alt="image" src="https://github.com/user-attachments/assets/8fce478b-1ebd-45cb-b7b7-bd1a2801664a" />
 
+## HU12: Visualización de indicadores consolidados por líder
+1. Verificar que cada líder tenga un bloque de KPIs con el promedio de su equipo.
+2. La información debe actualizarse al cambiar de semestre o periodo.
+<img width="1271" height="530" alt="image" src="https://github.com/user-attachments/assets/22fad84a-0606-4cb8-ab29-9851d1f54e7b" />
+
+## HU13: Exportación de resultados semestrales en Excel
+1. Debe existir un botón para exportar resultados a Excel.
+2. Validar que el archivo incluya todos los indicadores y promedios por líder.
+<img width="1065" height="220" alt="image" src="https://github.com/user-attachments/assets/8b7f09fb-724c-4bcf-beeb-b0a5a45f1473" />
+<img width="1581" height="116" alt="image" src="https://github.com/user-attachments/assets/cd1a748e-d9d4-459a-a86d-75e4447714f9" />
+
 
 
 
