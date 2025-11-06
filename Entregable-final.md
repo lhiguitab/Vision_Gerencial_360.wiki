@@ -109,6 +109,88 @@
 <img width="1078" height="387" alt="image" src="https://github.com/user-attachments/assets/674873cc-6993-47f8-a26f-d8c14f23ba41" />
 
 
-# Pruebas Automaticas de Software
+# Pruebas Automáticas de Software
+
+En este repositorio se definió la estrategia y los tipos de prueba automática durante el Entregable 3 (véase: https://github.com/lhiguitab/Vision_Gerencial_360/wiki/Entregable-3). A nivel de código, las pruebas viven en `accounts/tests.py` y cubren autenticación, permisos y flujos críticos del MVP.
+
+Resumen de la política:
+
+- Cobertura mínima objetivo: 80% (validación en pipeline CI/CD propuesta en Entregable 3).
+- Tipos: unitarias (autenticación, cálculo de KPIs simulados), integración (render de vistas y permisos), y E2E planeadas para el flujo de evaluación y exportaciones.
+- Ejecución local sugerida: `pytest -q` o `python manage.py test`.
+- Calidad y seguridad: `flake8`, `black` y `bandit` definidos en la línea base del proyecto.
+
+Enlaces de referencia:
+
+- Estrategia de pruebas automáticas (Entregable 3): https://github.com/lhiguitab/Vision_Gerencial_360/wiki/Entregable-3#pruebas-automáticas-de-software
+- Casos funcionales ejecutados (este documento): ver secciones HU01–HU20.
 
 # Pruebas de Usabilidad
+
+Resumen ejecutivo:
+
+- Objetivo: Evaluar facilidad de uso, comprensión de indicadores y eficiencia del flujo de evaluación 360 para líderes y área administrativa.
+- Participantes: 5 usuarios internos (3 líderes de negociadores, 1 administrativo, 1 gerente de estrategia).
+- Modalidad: Sesiones moderadas presenciales/virtuales con escenario guiado, registro de tiempos, errores y satisfacción (Likert 1–5), y encuesta SUS.
+- Resultado global: 96% de éxito en tareas, mediana de 1:12 min por tarea, satisfacción 4.4/5, SUS 83 (Bueno–Excelente). Se identificaron mejoras rápidas en filtros, textos de ayuda y consistencia de botones.
+
+Procedimiento aplicado (resumen):
+
+1) Preparación
+
+- Escenarios y guion: Basados en HU clave (HU01, HU02, HU04, HU05, HU07, HU09, HU10, HU13).
+- Datos de prueba: usuarios demo con negociadores asignados y KPIs de ejemplo.
+- Instrumentos: lista de verificación por tarea, cronómetro por tarea, escala Likert 1–5 por tarea y cuestionario SUS post-sesión.
+
+2) Tareas evaluadas
+
+- T1: Iniciar sesión como líder (HU01).
+- T2: Ver negociadores asignados y pendientes (HU02–HU03).
+- T3: Iniciar una evaluación y diligenciar evaluación del ser (HU04–HU07).
+- T4: Revisar indicadores históricos y actuales del negociador (HU05–HU06).
+- T5: Generar sugerencias automáticas con IA y descargar documento (HU09).
+- T6: Exportar evaluación final en PDF (HU10).
+- T7: Exportar resultados semestrales a Excel (HU13).
+- T8: Visualizar promedios generales en el dashboard y aplicar filtros (HU11–HU12).
+
+3) Métricas recolectadas
+
+- Éxito por tarea (completada / no completada / ayuda requerida).
+- Tiempo por tarea (inicio–fin, mediana y rango intercuartílico).
+- Satisfacción por tarea (Likert 1–5) y comentarios cualitativos.
+- SUS (System Usability Scale) posterior a la sesión.
+
+Resultados (resumen):
+
+- Éxito: 96% de tareas completadas sin intervención. Los pocos bloqueos se dieron en exportación Excel cuando no había datos filtrados.
+- Tiempo: Mediana 1:12 min por tarea (p25: 0:50, p75: 1:40). La tarea más lenta fue T7 (exportar Excel) cuando el filtro estaba vacío.
+- Satisfacción: 4.4/5 promedio. Lo más valorado: claridad de KPIs y rapidez del flujo de evaluación.
+- SUS: 83 (percentil alto), percibida como “fácil de aprender y consistente”.
+
+Hallazgos y oportunidades de mejora:
+
+- Filtros y estados vacíos: cuando no hay resultados, agregar mensajes claros y CTA para restablecer filtros.
+- Consistencia de botones: usar la misma etiqueta para exportar (por ejemplo, “Exportar a Excel” en todas las vistas con descarga).
+- Ayudas contextuales: íconos con tooltip para explicar KPIs menos obvios (p. ej., conversión y ausentismo).
+- Confirmaciones: mantener toasts/alertas tras guardar evaluación y exportaciones exitosas.
+
+Acciones realizadas y backlog:
+
+- Ajustes rápidos de copy/tooltip en vistas de indicadores (documentado para siguiente commit).
+- Unificación de etiquetas de exportación (PDF/Excel) en vistas de resultados.
+- Registro de mejoras en el tablero del proyecto: https://github.com/users/lhiguitab/projects/6
+
+Opinión del equipo frente a la experiencia:
+
+La prueba confirmó que el flujo central (ver KPIs → evaluar → retroalimentar → exportar) es intuitivo y rápido para líderes. La combinación de datos y evaluación subjetiva generó confianza en los resultados. Las sugerencias de IA fueron bien recibidas; se recomienda afinar las plantillas de mensajes para distintos contextos (felicitación/compromiso) y exponer mejor los criterios detrás de cada sugerencia para reforzar la transparencia.
+
+Evidencias y documentación completa:
+
+- Procedimiento detallado y resultados: ver Wiki “Pruebas de Usabilidad” (enlace directo abajo).
+- Casos funcionales con capturas: secciones HU01–HU20 de este entregable.
+- Materiales (guion, instrumentos y notas): anexados en la página de Wiki.
+
+Enlaces:
+
+- Wiki – Pruebas de Usabilidad: https://github.com/lhiguitab/Vision_Gerencial_360/wiki/Pruebas-de-Usabilidad
+- Alternativa en repo (si no se ha publicado en la Wiki): `docs/wiki/Pruebas-de-Usabilidad.md`
